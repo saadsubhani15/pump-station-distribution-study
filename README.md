@@ -1,1 +1,1 @@
-# pump-station-distribution-study
+# Industrial electrical distribution study of a 25 kV pump station covering transformer sizing, load flow, voltage drop, short-circuit analysis and protection coordination using Python and pandapower.
