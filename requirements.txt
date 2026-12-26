@@ -1,0 +1,2 @@
+pandapower==3.5.6
+ezdxf==1.4.5

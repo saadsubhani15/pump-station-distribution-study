@@ -1,0 +1,15 @@
+item,qty,unit,CAD_each,CAD_total
+T1,1,unit,46000,46000
+T2,1,unit,5200,5200
+MV incoming assembly,1,assembly,32000,32000
+600 V switchboard,1,assembly,25500,25500
+MCC with motor starters,1,assembly,49000,49000
+208 V panel,1,unit,4500,4500
+F1,120,set-m,155,18600
+F2,65,set-m,94,6110
+F3,80,set-m,94,7520
+F4,95,set-m,94,8930
+F5,50,set-m,28,1400
+F6,70,set-m,15,1050
+F7,30,set-m,22,660
+F8,20,set-m,74,1480

@@ -1,0 +1,3288 @@
+{
+  "alternative": [
+    {
+      "T1": 750,
+      "T2": 75,
+      "bus": "GRID",
+      "max_kA": 5.7735026918962555
+    },
+    {
+      "T1": 750,
+      "T2": 75,
+      "bus": "MAIN",
+      "max_kA": 12.928548144068687
+    },
+    {
+      "T1": 750,
+      "T2": 75,
+      "bus": "MCC",
+      "max_kA": 12.410435019854894
+    },
+    {
+      "T1": 750,
+      "T2": 75,
+      "bus": "P1",
+      "max_kA": 9.838426475004661
+    },
+    {
+      "T1": 750,
+      "T2": 75,
+      "bus": "P2",
+      "max_kA": 9.338670294718435
+    },
+    {
+      "T1": 750,
+      "T2": 75,
+      "bus": "P3",
+      "max_kA": 8.875182427574666
+    },
+    {
+      "T1": 750,
+      "T2": 75,
+      "bus": "COMP",
+      "max_kA": 6.9576438429822085
+    },
+    {
+      "T1": 750,
+      "T2": 75,
+      "bus": "FAN",
+      "max_kA": 2.7216733798911092
+    },
+    {
+      "T1": 750,
+      "T2": 75,
+      "bus": "AUX",
+      "max_kA": 7.546810161809541
+    },
+    {
+      "T1": 750,
+      "T2": 75,
+      "bus": "LV",
+      "max_kA": 4.529336756542723
+    },
+    {
+      "T1": 750,
+      "T2": 75,
+      "bus": "PANEL",
+      "max_kA": 3.9509657228297965
+    },
+    {
+      "T1": 1000,
+      "T2": 75,
+      "bus": "GRID",
+      "max_kA": 5.7735026918962555
+    },
+    {
+      "T1": 1000,
+      "T2": 75,
+      "bus": "MAIN",
+      "max_kA": 16.935266947773137
+    },
+    {
+      "T1": 1000,
+      "T2": 75,
+      "bus": "MCC",
+      "max_kA": 16.055457234075206
+    },
+    {
+      "T1": 1000,
+      "T2": 75,
+      "bus": "P1",
+      "max_kA": 11.896293841583756
+    },
+    {
+      "T1": 1000,
+      "T2": 75,
+      "bus": "P2",
+      "max_kA": 11.144886430615495
+    },
+    {
+      "T1": 1000,
+      "T2": 75,
+      "bus": "P3",
+      "max_kA": 10.465907800419178
+    },
+    {
+      "T1": 1000,
+      "T2": 75,
+      "bus": "COMP",
+      "max_kA": 7.652203791668443
+    },
+    {
+      "T1": 1000,
+      "T2": 75,
+      "bus": "FAN",
+      "max_kA": 2.775656646954572
+    },
+    {
+      "T1": 1000,
+      "T2": 75,
+      "bus": "AUX",
+      "max_kA": 8.367167006956121
+    },
+    {
+      "T1": 1000,
+      "T2": 75,
+      "bus": "LV",
+      "max_kA": 4.653993930841997
+    },
+    {
+      "T1": 1000,
+      "T2": 75,
+      "bus": "PANEL",
+      "max_kA": 4.040637535004443
+    }
+  ],
+  "sizing": [
+    {
+      "id": "F1",
+      "case": "Combined",
+      "max_A": 699.201461568142,
+      "minimum_sets_current_only": 3,
+      "proposed_sets": 3,
+      "mm2": 240,
+      "assumed_A_per_set": 300,
+      "margin_A": 200.798538431858,
+      "branch_drop_pct": 0.3354600437706412,
+      "under_2_pct": true
+    },
+    {
+      "id": "F2",
+      "case": "Combined",
+      "max_A": 212.3077532801292,
+      "minimum_sets_current_only": 1,
+      "proposed_sets": 1,
+      "mm2": 120,
+      "assumed_A_per_set": 225,
+      "margin_A": 12.692246719870809,
+      "branch_drop_pct": 0.8409268772201606,
+      "under_2_pct": true
+    },
+    {
+      "id": "F3",
+      "case": "Combined",
+      "max_A": 212.74647945263303,
+      "minimum_sets_current_only": 1,
+      "proposed_sets": 1,
+      "mm2": 120,
+      "assumed_A_per_set": 225,
+      "margin_A": 12.253520547366975,
+      "branch_drop_pct": 1.037138293405726,
+      "under_2_pct": true
+    },
+    {
+      "id": "F4",
+      "case": "Combined",
+      "max_A": 213.1888859689779,
+      "minimum_sets_current_only": 1,
+      "proposed_sets": 1,
+      "mm2": 120,
+      "assumed_A_per_set": 225,
+      "margin_A": 11.8111140310221,
+      "branch_drop_pct": 1.2341779031113775,
+      "under_2_pct": true
+    },
+    {
+      "id": "F5",
+      "case": "Combined",
+      "max_A": 40.20183898180955,
+      "minimum_sets_current_only": 1,
+      "proposed_sets": 1,
+      "mm2": 25,
+      "assumed_A_per_set": 75,
+      "margin_A": 34.79816101819045,
+      "branch_drop_pct": 0.49042204160886227,
+      "under_2_pct": true
+    },
+    {
+      "id": "F6",
+      "case": "Combined",
+      "max_A": 20.872091790821617,
+      "minimum_sets_current_only": 1,
+      "proposed_sets": 1,
+      "mm2": 10,
+      "assumed_A_per_set": 42,
+      "margin_A": 21.127908209178383,
+      "branch_drop_pct": 0.8558588567461944,
+      "under_2_pct": true
+    },
+    {
+      "id": "F7",
+      "case": "Combined",
+      "max_A": 32.063597075429115,
+      "minimum_sets_current_only": 1,
+      "proposed_sets": 1,
+      "mm2": 16,
+      "assumed_A_per_set": 60,
+      "margin_A": 27.936402924570885,
+      "branch_drop_pct": 0.3904452377997525,
+      "under_2_pct": true
+    },
+    {
+      "id": "F8",
+      "case": "Combined",
+      "max_A": 92.49114540988718,
+      "minimum_sets_current_only": 1,
+      "proposed_sets": 1,
+      "mm2": 70,
+      "assumed_A_per_set": 165,
+      "margin_A": 72.50885459011282,
+      "branch_drop_pct": 0.5304458625292385,
+      "under_2_pct": true
+    }
+  ],
+  "cases": [
+    {
+      "case": "Duty",
+      "T1_kVA": 750,
+      "T2_kVA": 45,
+      "scheduled_kVA": 393.070847555492,
+      "source_kW": 351.58054958332576,
+      "source_kvar": 200.5224716691476,
+      "source_kVA": 404.7445422604454,
+      "loss_kW": 5.449733445060351,
+      "T1_pct": 53.965938968059376,
+      "T2_pct": 55.467255801355066,
+      "worst_bus": "PANEL",
+      "min_pu": 0.9579861432015998,
+      "max_feeder_pct": 71.11455700206076
+    },
+    {
+      "case": "Growth",
+      "T1_kVA": 750,
+      "T2_kVA": 45,
+      "scheduled_kVA": 510.9921018221396,
+      "source_kW": 459.3595351874078,
+      "source_kvar": 266.7032504731104,
+      "source_kVA": 531.1702235446882,
+      "loss_kW": 9.389474165268052,
+      "T1_pct": 70.82269647262508,
+      "T2_pct": 73.1328704044242,
+      "worst_bus": "PANEL",
+      "min_pu": 0.944553671690076,
+      "max_feeder_pct": 93.32764428005899
+    },
+    {
+      "case": "Overlap",
+      "T1_kVA": 750,
+      "T2_kVA": 45,
+      "scheduled_kVA": 554.5540152446804,
+      "source_kW": 497.92976677339993,
+      "source_kvar": 291.08826660828237,
+      "source_kVA": 576.7724261752004,
+      "loss_kW": 9.693687444623755,
+      "T1_pct": 76.90299015669338,
+      "T2_pct": 55.97034581501197,
+      "worst_bus": "PANEL",
+      "min_pu": 0.949375276055099,
+      "max_feeder_pct": 71.9114776042206
+    },
+    {
+      "case": "Combined",
+      "T1_kVA": 750,
+      "T2_kVA": 45,
+      "scheduled_kVA": 720.9202198180847,
+      "source_kW": 651.5265657934632,
+      "source_kvar": 390.6440082938207,
+      "source_kVA": 759.6641410192314,
+      "loss_kW": 16.819662666110716,
+      "T1_pct": 101.28855213589752,
+      "T2_pct": 74.04770561074363,
+      "worst_bus": "PANEL",
+      "min_pu": 0.9328840197273189,
+      "max_feeder_pct": 94.7506159862124
+    },
+    {
+      "case": "Start P3",
+      "T1_kVA": 750,
+      "T2_kVA": 45,
+      "scheduled_kVA": null,
+      "source_kW": 665.4911723797557,
+      "source_kvar": 1112.4179894050314,
+      "source_kVA": 1296.2840289332096,
+      "loss_kW": 75.90403415788228,
+      "T1_pct": 172.83787052442793,
+      "T2_pct": 60.139801021530474,
+      "worst_bus": "P3",
+      "min_pu": 0.8682239965857584,
+      "max_feeder_pct": 399.7363302751654
+    },
+    {
+      "case": "500 duty",
+      "T1_kVA": 500,
+      "T2_kVA": 45,
+      "scheduled_kVA": 393.070847555492,
+      "source_kW": 352.7581563893716,
+      "source_kvar": 207.1571583408538,
+      "source_kVA": 409.08728304737843,
+      "loss_kW": 6.6273402185118675,
+      "T1_pct": 81.8174566094757,
+      "T2_pct": 56.07954692845044,
+      "worst_bus": "PANEL",
+      "min_pu": 0.9475266013974966,
+      "max_feeder_pct": 71.87759226556571
+    },
+    {
+      "case": "500 growth",
+      "T1_kVA": 500,
+      "T2_kVA": 45,
+      "scheduled_kVA": 510.9921018221396,
+      "source_kW": 461.4769153973189,
+      "source_kvar": 278.4108301256012,
+      "source_kVA": 538.9559664535226,
+      "loss_kW": 11.506854375214964,
+      "T1_pct": 107.79119329070453,
+      "T2_pct": 74.24705809637669,
+      "worst_bus": "PANEL",
+      "min_pu": 0.9303792370071835,
+      "max_feeder_pct": 94.69554390503538
+    },
+    {
+      "case": "Aux upgrade",
+      "T1_kVA": 750,
+      "T2_kVA": 75,
+      "scheduled_kVA": 510.9921018221396,
+      "source_kW": 459.18099457215123,
+      "source_kvar": 266.31626285974266,
+      "source_kVA": 530.8215685518529,
+      "loss_kW": 9.210933550048576,
+      "T1_pct": 70.77620914024706,
+      "T2_pct": 43.483008774846226,
+      "worst_bus": "PANEL",
+      "min_pu": 0.9531712253779339,
+      "max_feeder_pct": 93.32457458056547
+    },
+    {
+      "case": "Both upgrades",
+      "T1_kVA": 1000,
+      "T2_kVA": 75,
+      "scheduled_kVA": 720.9202198180847,
+      "source_kW": 649.2135524882844,
+      "source_kvar": 378.57216904566474,
+      "source_kVA": 751.528525014452,
+      "loss_kW": 14.506649360938386,
+      "T1_pct": 75.1528525014452,
+      "T2_pct": 43.558749519900644,
+      "worst_bus": "PANEL",
+      "min_pu": 0.9515138339337458,
+      "max_feeder_pct": 93.77449816681128
+    }
+  ],
+  "feeders": [
+    {
+      "case": "Duty",
+      "id": "F1",
+      "origin": "MAIN",
+      "end": "MCC",
+      "m": 40,
+      "mm2": 240,
+      "sets": 3,
+      "limit_A": 900,
+      "current_A": 365.676391715134,
+      "usage_pct": 40.63071019057045,
+      "drop_pct_nominal": 0.17553154633971335,
+      "loss_kW": 0.5260091029487546
+    },
+    {
+      "case": "Duty",
+      "id": "F2",
+      "origin": "MCC",
+      "end": "P1",
+      "m": 65,
+      "mm2": 120,
+      "sets": 1,
+      "limit_A": 225,
+      "current_A": 159.76555340817362,
+      "usage_pct": 71.00691262585494,
+      "drop_pct_nominal": 0.6328045551761363,
+      "loss_kW": 0.9789721249907624
+    },
+    {
+      "case": "Duty",
+      "id": "F3",
+      "origin": "MCC",
+      "end": "P2",
+      "m": 80,
+      "mm2": 120,
+      "sets": 1,
+      "limit_A": 225,
+      "current_A": 160.00775325463673,
+      "usage_pct": 71.11455700206076,
+      "drop_pct_nominal": 0.780024043505112,
+      "loss_kW": 1.2085446896209495
+    },
+    {
+      "case": "Duty",
+      "id": "F4",
+      "origin": "MCC",
+      "end": "P3",
+      "m": 95,
+      "mm2": 120,
+      "sets": 1,
+      "limit_A": 225,
+      "current_A": 0.0,
+      "usage_pct": 0.0,
+      "drop_pct_nominal": 0.0,
+      "loss_kW": 0.0
+    },
+    {
+      "case": "Duty",
+      "id": "F5",
+      "origin": "MCC",
+      "end": "COMP",
+      "m": 50,
+      "mm2": 25,
+      "sets": 1,
+      "limit_A": 75,
+      "current_A": 30.282053033127788,
+      "usage_pct": 40.376070710837055,
+      "drop_pct_nominal": 0.3693469639608149,
+      "loss_kW": 0.12985914714009478
+    },
+    {
+      "case": "Duty",
+      "id": "F6",
+      "origin": "MCC",
+      "end": "FAN",
+      "m": 70,
+      "mm2": 10,
+      "sets": 1,
+      "limit_A": 42,
+      "current_A": 15.705942180427403,
+      "usage_pct": 37.39510042958905,
+      "drop_pct_nominal": 0.6437520581983547,
+      "loss_kW": 0.12226381637959333
+    },
+    {
+      "case": "Duty",
+      "id": "F7",
+      "origin": "MAIN",
+      "end": "AUX",
+      "m": 30,
+      "mm2": 16,
+      "sets": 1,
+      "limit_A": 60,
+      "current_A": 24.018026305971738,
+      "usage_pct": 40.030043843286236,
+      "drop_pct_nominal": 0.2929815862392049,
+      "loss_kW": 0.07658572422808083
+    },
+    {
+      "case": "Duty",
+      "id": "F8",
+      "origin": "LV",
+      "end": "PANEL",
+      "m": 20,
+      "mm2": 70,
+      "sets": 1,
+      "limit_A": 165,
+      "current_A": 69.28276821413426,
+      "usage_pct": 41.9895564934147,
+      "drop_pct_nominal": 0.3973396717224631,
+      "loss_kW": 0.09710784989108712
+    },
+    {
+      "case": "Growth",
+      "id": "F1",
+      "origin": "MAIN",
+      "end": "MCC",
+      "m": 40,
+      "mm2": 240,
+      "sets": 3,
+      "limit_A": 900,
+      "current_A": 479.7320803409041,
+      "usage_pct": 53.303564482322685,
+      "drop_pct_nominal": 0.23026871973941265,
+      "loss_kW": 0.9053092060668511
+    },
+    {
+      "case": "Growth",
+      "id": "F2",
+      "origin": "MCC",
+      "end": "P1",
+      "m": 65,
+      "mm2": 120,
+      "sets": 1,
+      "limit_A": 225,
+      "current_A": 209.56539917321106,
+      "usage_pct": 93.14017741031603,
+      "drop_pct_nominal": 0.8300636239604087,
+      "loss_kW": 1.684392068318663
+    },
+    {
+      "case": "Growth",
+      "id": "F3",
+      "origin": "MCC",
+      "end": "P2",
+      "m": 80,
+      "mm2": 120,
+      "sets": 1,
+      "limit_A": 225,
+      "current_A": 209.98719963013275,
+      "usage_pct": 93.32764428005899,
+      "drop_pct_nominal": 1.0236851374890832,
+      "loss_kW": 2.0814515388115353
+    },
+    {
+      "case": "Growth",
+      "id": "F4",
+      "origin": "MCC",
+      "end": "P3",
+      "m": 95,
+      "mm2": 120,
+      "sets": 1,
+      "limit_A": 225,
+      "current_A": 0.0,
+      "usage_pct": 0.0,
+      "drop_pct_nominal": 0.0,
+      "loss_kW": 0.0
+    },
+    {
+      "case": "Growth",
+      "id": "F5",
+      "origin": "MCC",
+      "end": "COMP",
+      "m": 50,
+      "mm2": 25,
+      "sets": 1,
+      "limit_A": 75,
+      "current_A": 39.686311190071116,
+      "usage_pct": 52.915081586761495,
+      "drop_pct_nominal": 0.48412502859944695,
+      "loss_kW": 0.22304032118746625
+    },
+    {
+      "case": "Growth",
+      "id": "F6",
+      "origin": "MCC",
+      "end": "FAN",
+      "m": 70,
+      "mm2": 10,
+      "sets": 1,
+      "limit_A": 42,
+      "current_A": 20.602398562847824,
+      "usage_pct": 49.053329911542434,
+      "drop_pct_nominal": 0.8447658249903789,
+      "loss_kW": 0.21038052198231807
+    },
+    {
+      "case": "Growth",
+      "id": "F7",
+      "origin": "MAIN",
+      "end": "AUX",
+      "m": 30,
+      "mm2": 16,
+      "sets": 1,
+      "limit_A": 60,
+      "current_A": 31.667461810954116,
+      "usage_pct": 52.77910301825687,
+      "drop_pct_nominal": 0.38568234887045305,
+      "loss_kW": 0.13313728680781206
+    },
+    {
+      "case": "Growth",
+      "id": "F8",
+      "origin": "LV",
+      "end": "PANEL",
+      "m": 20,
+      "mm2": 70,
+      "sets": 1,
+      "limit_A": 165,
+      "current_A": 91.34844753159337,
+      "usage_pct": 55.362695473692945,
+      "drop_pct_nominal": 0.5238919167472766,
+      "loss_kW": 0.16881312782053917
+    },
+    {
+      "case": "Overlap",
+      "id": "F1",
+      "origin": "MAIN",
+      "end": "MCC",
+      "m": 40,
+      "mm2": 240,
+      "sets": 3,
+      "limit_A": 900,
+      "current_A": 530.9902362522471,
+      "usage_pct": 58.99891513913856,
+      "drop_pct_nominal": 0.25476900552757753,
+      "loss_kW": 1.1091045449604375
+    },
+    {
+      "case": "Overlap",
+      "id": "F2",
+      "origin": "MCC",
+      "end": "P1",
+      "m": 65,
+      "mm2": 120,
+      "sets": 1,
+      "limit_A": 225,
+      "current_A": 161.3006742035702,
+      "usage_pct": 71.68918853492009,
+      "drop_pct_nominal": 0.6388853821911122,
+      "loss_kW": 0.9978755809569306
+    },
+    {
+      "case": "Overlap",
+      "id": "F3",
+      "origin": "MCC",
+      "end": "P2",
+      "m": 80,
+      "mm2": 120,
+      "sets": 1,
+      "limit_A": 225,
+      "current_A": 161.54996969456207,
+      "usage_pct": 71.79998653091647,
+      "drop_pct_nominal": 0.7875429329737393,
+      "loss_kW": 1.2319538012785791
+    },
+    {
+      "case": "Overlap",
+      "id": "F4",
+      "origin": "MCC",
+      "end": "P3",
+      "m": 95,
+      "mm2": 120,
+      "sets": 1,
+      "limit_A": 225,
+      "current_A": 161.80082460949635,
+      "usage_pct": 71.9114776042206,
+      "drop_pct_nominal": 0.9366679877636397,
+      "loss_kW": 1.4674919910904471
+    },
+    {
+      "case": "Overlap",
+      "id": "F5",
+      "origin": "MCC",
+      "end": "COMP",
+      "m": 50,
+      "mm2": 25,
+      "sets": 1,
+      "limit_A": 75,
+      "current_A": 30.571420728757865,
+      "usage_pct": 40.761894305010486,
+      "drop_pct_nominal": 0.37287982415447063,
+      "loss_kW": 0.13235280769297725
+    },
+    {
+      "case": "Overlap",
+      "id": "F6",
+      "origin": "MCC",
+      "end": "FAN",
+      "m": 70,
+      "mm2": 10,
+      "sets": 1,
+      "limit_A": 42,
+      "current_A": 15.856891108007305,
+      "usage_pct": 37.75450263811263,
+      "drop_pct_nominal": 0.6499537952967871,
+      "loss_kW": 0.12462525125307884
+    },
+    {
+      "case": "Overlap",
+      "id": "F7",
+      "origin": "MAIN",
+      "end": "AUX",
+      "m": 30,
+      "mm2": 16,
+      "sets": 1,
+      "limit_A": 60,
+      "current_A": 24.23587066720365,
+      "usage_pct": 40.393117778672746,
+      "drop_pct_nominal": 0.2956137194797037,
+      "loss_kW": 0.07798129513376245
+    },
+    {
+      "case": "Overlap",
+      "id": "F8",
+      "origin": "LV",
+      "end": "PANEL",
+      "m": 20,
+      "mm2": 70,
+      "sets": 1,
+      "limit_A": 165,
+      "current_A": 69.91116538615502,
+      "usage_pct": 42.370403264336375,
+      "drop_pct_nominal": 0.40094374797170484,
+      "loss_kW": 0.09887738182638023
+    },
+    {
+      "case": "Combined",
+      "id": "F1",
+      "origin": "MAIN",
+      "end": "MCC",
+      "m": 40,
+      "mm2": 240,
+      "sets": 3,
+      "limit_A": 900,
+      "current_A": 699.201461568142,
+      "usage_pct": 77.68905128534912,
+      "drop_pct_nominal": 0.3354600437706412,
+      "loss_kW": 1.9231097469319947
+    },
+    {
+      "case": "Combined",
+      "id": "F2",
+      "origin": "MCC",
+      "end": "P1",
+      "m": 65,
+      "mm2": 120,
+      "sets": 1,
+      "limit_A": 225,
+      "current_A": 212.3077532801292,
+      "usage_pct": 94.35900145783519,
+      "drop_pct_nominal": 0.8409268772201606,
+      "loss_kW": 1.7287641139021315
+    },
+    {
+      "case": "Combined",
+      "id": "F3",
+      "origin": "MCC",
+      "end": "P2",
+      "m": 80,
+      "mm2": 120,
+      "sets": 1,
+      "limit_A": 225,
+      "current_A": 212.74647945263303,
+      "usage_pct": 94.5539908678369,
+      "drop_pct_nominal": 1.037138293405726,
+      "loss_kW": 2.136512432313026
+    },
+    {
+      "case": "Combined",
+      "id": "F4",
+      "origin": "MCC",
+      "end": "P3",
+      "m": 95,
+      "mm2": 120,
+      "sets": 1,
+      "limit_A": 225,
+      "current_A": 213.1888859689779,
+      "usage_pct": 94.7506159862124,
+      "drop_pct_nominal": 1.2341779031113775,
+      "loss_kW": 2.5476713240231987
+    },
+    {
+      "case": "Combined",
+      "id": "F5",
+      "origin": "MCC",
+      "end": "COMP",
+      "m": 50,
+      "mm2": 25,
+      "sets": 1,
+      "limit_A": 75,
+      "current_A": 40.20183898180955,
+      "usage_pct": 53.60245197574608,
+      "drop_pct_nominal": 0.49042204160886227,
+      "loss_kW": 0.22887257428886448
+    },
+    {
+      "case": "Combined",
+      "id": "F6",
+      "origin": "MCC",
+      "end": "FAN",
+      "m": 70,
+      "mm2": 10,
+      "sets": 1,
+      "limit_A": 42,
+      "current_A": 20.872091790821617,
+      "usage_pct": 49.695456644813376,
+      "drop_pct_nominal": 0.8558588567461944,
+      "loss_kW": 0.21592449437149788
+    },
+    {
+      "case": "Combined",
+      "id": "F7",
+      "origin": "MAIN",
+      "end": "AUX",
+      "m": 30,
+      "mm2": 16,
+      "sets": 1,
+      "limit_A": 60,
+      "current_A": 32.063597075429115,
+      "usage_pct": 53.43932845904853,
+      "drop_pct_nominal": 0.3904452377997525,
+      "loss_kW": 0.13648900758198718
+    },
+    {
+      "case": "Combined",
+      "id": "F8",
+      "origin": "LV",
+      "end": "PANEL",
+      "m": 20,
+      "mm2": 70,
+      "sets": 1,
+      "limit_A": 165,
+      "current_A": 92.49114540988718,
+      "usage_pct": 56.05523964235586,
+      "drop_pct_nominal": 0.5304458625292385,
+      "loss_kW": 0.1730629850997152
+    },
+    {
+      "case": "Start P3",
+      "id": "F1",
+      "origin": "MAIN",
+      "end": "MCC",
+      "m": 40,
+      "mm2": 240,
+      "sets": 3,
+      "limit_A": 900,
+      "current_A": 1226.392615051883,
+      "usage_pct": 136.26584611687588,
+      "drop_pct_nominal": 0.5675812041433193,
+      "loss_kW": 5.916412792867587
+    },
+    {
+      "case": "Start P3",
+      "id": "F2",
+      "origin": "MCC",
+      "end": "P1",
+      "m": 65,
+      "mm2": 120,
+      "sets": 1,
+      "limit_A": 225,
+      "current_A": 173.49455042854117,
+      "usage_pct": 77.10868907935163,
+      "drop_pct_nominal": 0.6871875079028311,
+      "loss_kW": 1.154451535127471
+    },
+    {
+      "case": "Start P3",
+      "id": "F3",
+      "origin": "MCC",
+      "end": "P2",
+      "m": 80,
+      "mm2": 120,
+      "sets": 1,
+      "limit_A": 225,
+      "current_A": 173.80524867631675,
+      "usage_pct": 77.2467771894741,
+      "drop_pct_nominal": 0.8472928017584369,
+      "loss_kW": 1.4259570179902814
+    },
+    {
+      "case": "Start P3",
+      "id": "F4",
+      "origin": "MCC",
+      "end": "P3",
+      "m": 95,
+      "mm2": 120,
+      "sets": 1,
+      "limit_A": 225,
+      "current_A": 899.4067431191223,
+      "usage_pct": 399.7363302751654,
+      "drop_pct_nominal": 3.428023600015928,
+      "loss_kW": 45.34470251230102
+    },
+    {
+      "case": "Start P3",
+      "id": "F5",
+      "origin": "MCC",
+      "end": "COMP",
+      "m": 50,
+      "mm2": 25,
+      "sets": 1,
+      "limit_A": 75,
+      "current_A": 32.86827841348476,
+      "usage_pct": 43.82437121797969,
+      "drop_pct_nominal": 0.4009254928768913,
+      "loss_kW": 0.152987458143565
+    },
+    {
+      "case": "Start P3",
+      "id": "F6",
+      "origin": "MCC",
+      "end": "FAN",
+      "m": 70,
+      "mm2": 10,
+      "sets": 1,
+      "limit_A": 42,
+      "current_A": 17.055961575441195,
+      "usage_pct": 40.60943232247903,
+      "drop_pct_nominal": 0.6992327398408493,
+      "loss_kW": 0.14418576205622174
+    },
+    {
+      "case": "Start P3",
+      "id": "F7",
+      "origin": "MAIN",
+      "end": "AUX",
+      "m": 30,
+      "mm2": 16,
+      "sets": 1,
+      "limit_A": 60,
+      "current_A": 26.041297731593673,
+      "usage_pct": 43.402162885989455,
+      "drop_pct_nominal": 0.3174011023316936,
+      "loss_kW": 0.09003231909853263
+    },
+    {
+      "case": "Start P3",
+      "id": "F8",
+      "origin": "LV",
+      "end": "PANEL",
+      "m": 20,
+      "mm2": 70,
+      "sets": 1,
+      "limit_A": 165,
+      "current_A": 75.11912807190028,
+      "usage_pct": 45.526744286000174,
+      "drop_pct_nominal": 0.43081342715359794,
+      "loss_kW": 0.11415763199305526
+    },
+    {
+      "case": "500 duty",
+      "id": "F1",
+      "origin": "MAIN",
+      "end": "MCC",
+      "m": 40,
+      "mm2": 240,
+      "sets": 3,
+      "limit_A": 900,
+      "current_A": 369.5915102796012,
+      "usage_pct": 41.065723364400135,
+      "drop_pct_nominal": 0.17741027663358278,
+      "loss_kW": 0.5373328442775938
+    },
+    {
+      "case": "500 duty",
+      "id": "F2",
+      "origin": "MCC",
+      "end": "P1",
+      "m": 65,
+      "mm2": 120,
+      "sets": 1,
+      "limit_A": 225,
+      "current_A": 161.47447505338704,
+      "usage_pct": 71.7664333570609,
+      "drop_pct_nominal": 0.6395738323759503,
+      "loss_kW": 1.0000271536120264
+    },
+    {
+      "case": "500 duty",
+      "id": "F3",
+      "origin": "MCC",
+      "end": "P2",
+      "m": 80,
+      "mm2": 120,
+      "sets": 1,
+      "limit_A": 225,
+      "current_A": 161.72458259752284,
+      "usage_pct": 71.87759226556571,
+      "drop_pct_nominal": 0.7883942383166698,
+      "loss_kW": 1.2346183797316557
+    },
+    {
+      "case": "500 duty",
+      "id": "F4",
+      "origin": "MCC",
+      "end": "P3",
+      "m": 95,
+      "mm2": 120,
+      "sets": 1,
+      "limit_A": 225,
+      "current_A": 8.546500828371397e-13,
+      "usage_pct": 3.7984448126095094e-13,
+      "drop_pct_nominal": -1.1102230246251565e-14,
+      "loss_kW": -2.465190328815662e-29
+    },
+    {
+      "case": "500 duty",
+      "id": "F5",
+      "origin": "MCC",
+      "end": "COMP",
+      "m": 50,
+      "mm2": 25,
+      "sets": 1,
+      "limit_A": 75,
+      "current_A": 30.604179011070045,
+      "usage_pct": 40.80557201476006,
+      "drop_pct_nominal": 0.3732797728234316,
+      "loss_kW": 0.13263660042696704
+    },
+    {
+      "case": "500 duty",
+      "id": "F6",
+      "origin": "MCC",
+      "end": "FAN",
+      "m": 70,
+      "mm2": 10,
+      "sets": 1,
+      "limit_A": 42,
+      "current_A": 15.873981075058687,
+      "usage_pct": 37.79519303585401,
+      "drop_pct_nominal": 0.6506559628640995,
+      "loss_kW": 0.12489402892899501
+    },
+    {
+      "case": "500 duty",
+      "id": "F7",
+      "origin": "MAIN",
+      "end": "AUX",
+      "m": 30,
+      "mm2": 16,
+      "sets": 1,
+      "limit_A": 60,
+      "current_A": 24.283156136378402,
+      "usage_pct": 40.471926893964,
+      "drop_pct_nominal": 0.2961849621935464,
+      "loss_kW": 0.07828588326406344
+    },
+    {
+      "case": "500 duty",
+      "id": "F8",
+      "origin": "LV",
+      "end": "PANEL",
+      "m": 20,
+      "mm2": 70,
+      "sets": 1,
+      "limit_A": 165,
+      "current_A": 70.04756577801857,
+      "usage_pct": 42.453070168496104,
+      "drop_pct_nominal": 0.40172605232101644,
+      "loss_kW": 0.09926358824691867
+    },
+    {
+      "case": "500 growth",
+      "id": "F1",
+      "origin": "MAIN",
+      "end": "MCC",
+      "m": 40,
+      "mm2": 240,
+      "sets": 3,
+      "limit_A": 900,
+      "current_A": 486.7432248152629,
+      "usage_pct": 54.08258053502922,
+      "drop_pct_nominal": 0.23363260411733977,
+      "loss_kW": 0.9319642309455478
+    },
+    {
+      "case": "500 growth",
+      "id": "F2",
+      "origin": "MCC",
+      "end": "P1",
+      "m": 65,
+      "mm2": 120,
+      "sets": 1,
+      "limit_A": 225,
+      "current_A": 212.62426508255814,
+      "usage_pct": 94.49967337002583,
+      "drop_pct_nominal": 0.8421806742470284,
+      "loss_kW": 1.7339224946515408
+    },
+    {
+      "case": "500 growth",
+      "id": "F3",
+      "origin": "MCC",
+      "end": "P2",
+      "m": 80,
+      "mm2": 120,
+      "sets": 1,
+      "limit_A": 225,
+      "current_A": 213.0649737863296,
+      "usage_pct": 94.69554390503538,
+      "drop_pct_nominal": 1.0386911498793228,
+      "loss_kW": 2.142914197037854
+    },
+    {
+      "case": "500 growth",
+      "id": "F4",
+      "origin": "MCC",
+      "end": "P3",
+      "m": 95,
+      "mm2": 120,
+      "sets": 1,
+      "limit_A": 225,
+      "current_A": 8.546500828371396e-13,
+      "usage_pct": 3.7984448126095094e-13,
+      "drop_pct_nominal": 0.0,
+      "loss_kW": 1.8488927466117464e-29
+    },
+    {
+      "case": "500 growth",
+      "id": "F5",
+      "origin": "MCC",
+      "end": "COMP",
+      "m": 50,
+      "mm2": 25,
+      "sets": 1,
+      "limit_A": 75,
+      "current_A": 40.261329664756936,
+      "usage_pct": 53.681772886342586,
+      "drop_pct_nominal": 0.49114872216636796,
+      "loss_kW": 0.22955044676523095
+    },
+    {
+      "case": "500 growth",
+      "id": "F6",
+      "origin": "MCC",
+      "end": "FAN",
+      "m": 70,
+      "mm2": 10,
+      "sets": 1,
+      "limit_A": 42,
+      "current_A": 20.90321898781708,
+      "usage_pct": 49.76956901861209,
+      "drop_pct_nominal": 0.8571392676009593,
+      "loss_kW": 0.2165690043755969
+    },
+    {
+      "case": "500 growth",
+      "id": "F7",
+      "origin": "MAIN",
+      "end": "AUX",
+      "m": 30,
+      "mm2": 16,
+      "sets": 1,
+      "limit_A": 60,
+      "current_A": 32.14991923386002,
+      "usage_pct": 53.58319872310003,
+      "drop_pct_nominal": 0.39148281793285333,
+      "loss_kW": 0.1372249128887594
+    },
+    {
+      "case": "500 growth",
+      "id": "F8",
+      "origin": "LV",
+      "end": "PANEL",
+      "m": 20,
+      "mm2": 70,
+      "sets": 1,
+      "limit_A": 165,
+      "current_A": 92.74015163613703,
+      "usage_pct": 56.20615250674971,
+      "drop_pct_nominal": 0.5318740404802624,
+      "loss_kW": 0.17399608565777866
+    },
+    {
+      "case": "Aux upgrade",
+      "id": "F1",
+      "origin": "MAIN",
+      "end": "MCC",
+      "m": 40,
+      "mm2": 240,
+      "sets": 3,
+      "limit_A": 900,
+      "current_A": 479.71634566101295,
+      "usage_pct": 53.301816184557005,
+      "drop_pct_nominal": 0.2302611703123958,
+      "loss_kW": 0.9052498207661186
+    },
+    {
+      "case": "Aux upgrade",
+      "id": "F2",
+      "origin": "MCC",
+      "end": "P1",
+      "m": 65,
+      "mm2": 120,
+      "sets": 1,
+      "limit_A": 225,
+      "current_A": 209.55853415703493,
+      "usage_pct": 93.13712629201552,
+      "drop_pct_nominal": 0.8300364297105678,
+      "loss_kW": 1.6842817143246924
+    },
+    {
+      "case": "Aux upgrade",
+      "id": "F3",
+      "origin": "MCC",
+      "end": "P2",
+      "m": 80,
+      "mm2": 120,
+      "sets": 1,
+      "limit_A": 225,
+      "current_A": 209.9802928062723,
+      "usage_pct": 93.32457458056547,
+      "drop_pct_nominal": 1.0236514626321913,
+      "loss_kW": 2.081314616344365
+    },
+    {
+      "case": "Aux upgrade",
+      "id": "F4",
+      "origin": "MCC",
+      "end": "P3",
+      "m": 95,
+      "mm2": 120,
+      "sets": 1,
+      "limit_A": 225,
+      "current_A": 0.0,
+      "usage_pct": 0.0,
+      "drop_pct_nominal": 0.0,
+      "loss_kW": 0.0
+    },
+    {
+      "case": "Aux upgrade",
+      "id": "F5",
+      "origin": "MCC",
+      "end": "COMP",
+      "m": 50,
+      "mm2": 25,
+      "sets": 1,
+      "limit_A": 75,
+      "current_A": 39.68502046938229,
+      "usage_pct": 52.913360625843055,
+      "drop_pct_nominal": 0.4841092632365207,
+      "loss_kW": 0.22302581351129475
+    },
+    {
+      "case": "Aux upgrade",
+      "id": "F6",
+      "origin": "MCC",
+      "end": "FAN",
+      "m": 70,
+      "mm2": 10,
+      "sets": 1,
+      "limit_A": 42,
+      "current_A": 20.601723436797556,
+      "usage_pct": 49.05172246856561,
+      "drop_pct_nominal": 0.8447380573466834,
+      "loss_kW": 0.21036673416598498
+    },
+    {
+      "case": "Aux upgrade",
+      "id": "F7",
+      "origin": "MAIN",
+      "end": "AUX",
+      "m": 30,
+      "mm2": 16,
+      "sets": 1,
+      "limit_A": 60,
+      "current_A": 31.38115852666376,
+      "usage_pct": 52.30193087777294,
+      "drop_pct_nominal": 0.38324135943719195,
+      "loss_kW": 0.13074079963463006
+    },
+    {
+      "case": "Aux upgrade",
+      "id": "F8",
+      "origin": "LV",
+      "end": "PANEL",
+      "m": 20,
+      "mm2": 70,
+      "sets": 1,
+      "limit_A": 165,
+      "current_A": 90.52257267307324,
+      "usage_pct": 54.862165256408026,
+      "drop_pct_nominal": 0.5191551206037648,
+      "loss_kW": 0.16577447121890118
+    },
+    {
+      "case": "Both upgrades",
+      "id": "F1",
+      "origin": "MAIN",
+      "end": "MCC",
+      "m": 40,
+      "mm2": 240,
+      "sets": 3,
+      "limit_A": 900,
+      "current_A": 692.0332109483307,
+      "usage_pct": 76.89257899425897,
+      "drop_pct_nominal": 0.3320222317302557,
+      "loss_kW": 1.8838802275241706
+    },
+    {
+      "case": "Both upgrades",
+      "id": "F2",
+      "origin": "MCC",
+      "end": "P1",
+      "m": 65,
+      "mm2": 120,
+      "sets": 1,
+      "limit_A": 225,
+      "current_A": 210.1385261685012,
+      "usage_pct": 93.39490051933386,
+      "drop_pct_nominal": 0.8323339412825592,
+      "loss_kW": 1.6936177385285245
+    },
+    {
+      "case": "Both upgrades",
+      "id": "F3",
+      "origin": "MCC",
+      "end": "P2",
+      "m": 80,
+      "mm2": 120,
+      "sets": 1,
+      "limit_A": 225,
+      "current_A": 210.56382682479972,
+      "usage_pct": 93.5839230332443,
+      "drop_pct_nominal": 1.026496538002597,
+      "loss_kW": 2.0928986124872653
+    },
+    {
+      "case": "Both upgrades",
+      "id": "F4",
+      "origin": "MCC",
+      "end": "P3",
+      "m": 95,
+      "mm2": 120,
+      "sets": 1,
+      "limit_A": 225,
+      "current_A": 210.9926208753254,
+      "usage_pct": 93.77449816681128,
+      "drop_pct_nominal": 1.2214615517902372,
+      "loss_kW": 2.495449652564874
+    },
+    {
+      "case": "Both upgrades",
+      "id": "F5",
+      "origin": "MCC",
+      "end": "COMP",
+      "m": 50,
+      "mm2": 25,
+      "sets": 1,
+      "limit_A": 75,
+      "current_A": 39.79406397529152,
+      "usage_pct": 53.058751967055365,
+      "drop_pct_nominal": 0.4854411697837402,
+      "loss_kW": 0.22425312437026473
+    },
+    {
+      "case": "Both upgrades",
+      "id": "F6",
+      "origin": "MCC",
+      "end": "FAN",
+      "m": 70,
+      "mm2": 10,
+      "sets": 1,
+      "limit_A": 42,
+      "current_A": 20.65876165862416,
+      "usage_pct": 49.18752775862895,
+      "drop_pct_nominal": 0.8470840440882199,
+      "loss_kW": 0.21153319528352532
+    },
+    {
+      "case": "Both upgrades",
+      "id": "F7",
+      "origin": "MAIN",
+      "end": "AUX",
+      "m": 30,
+      "mm2": 16,
+      "sets": 1,
+      "limit_A": 60,
+      "current_A": 31.4358197010957,
+      "usage_pct": 52.3930328351595,
+      "drop_pct_nominal": 0.3839042116892677,
+      "loss_kW": 0.13119665722543042
+    },
+    {
+      "case": "Both upgrades",
+      "id": "F8",
+      "origin": "LV",
+      "end": "PANEL",
+      "m": 20,
+      "mm2": 70,
+      "sets": 1,
+      "limit_A": 165,
+      "current_A": 90.68024913777859,
+      "usage_pct": 54.95772675016883,
+      "drop_pct_nominal": 0.5200594715440099,
+      "loss_kW": 0.16635248168906172
+    }
+  ],
+  "buses": [
+    {
+      "case": "Duty",
+      "bus": "GRID",
+      "pu": 1.0,
+      "volts_LL": 25000.0
+    },
+    {
+      "case": "Duty",
+      "bus": "MAIN",
+      "pu": 0.9806793298689657,
+      "volts_LL": 588.4075979213793
+    },
+    {
+      "case": "Duty",
+      "bus": "MCC",
+      "pu": 0.9789240144055685,
+      "volts_LL": 587.3544086433411
+    },
+    {
+      "case": "Duty",
+      "bus": "P1",
+      "pu": 0.9725959688538072,
+      "volts_LL": 583.5575813122844
+    },
+    {
+      "case": "Duty",
+      "bus": "P2",
+      "pu": 0.9711237739705174,
+      "volts_LL": 582.6742643823104
+    },
+    {
+      "case": "Duty",
+      "bus": "P3",
+      "pu": 0.9789240144055685,
+      "volts_LL": 587.3544086433411
+    },
+    {
+      "case": "Duty",
+      "bus": "COMP",
+      "pu": 0.9752305447659604,
+      "volts_LL": 585.1383268595762
+    },
+    {
+      "case": "Duty",
+      "bus": "FAN",
+      "pu": 0.972486493823585,
+      "volts_LL": 583.4918962941509
+    },
+    {
+      "case": "Duty",
+      "bus": "AUX",
+      "pu": 0.9777495140065736,
+      "volts_LL": 586.6497084039441
+    },
+    {
+      "case": "Duty",
+      "bus": "LV",
+      "pu": 0.9619595399188244,
+      "volts_LL": 200.08758430311548
+    },
+    {
+      "case": "Duty",
+      "bus": "PANEL",
+      "pu": 0.9579861432015998,
+      "volts_LL": 199.26111778593275
+    },
+    {
+      "case": "Growth",
+      "bus": "GRID",
+      "pu": 1.0,
+      "volts_LL": 25000.0
+    },
+    {
+      "case": "Growth",
+      "bus": "MAIN",
+      "pu": 0.9745197618201058,
+      "volts_LL": 584.7118570920635
+    },
+    {
+      "case": "Growth",
+      "bus": "MCC",
+      "pu": 0.9722170746227117,
+      "volts_LL": 583.330244773627
+    },
+    {
+      "case": "Growth",
+      "bus": "P1",
+      "pu": 0.9639164383831076,
+      "volts_LL": 578.3498630298645
+    },
+    {
+      "case": "Growth",
+      "bus": "P2",
+      "pu": 0.9619802232478208,
+      "volts_LL": 577.1881339486924
+    },
+    {
+      "case": "Growth",
+      "bus": "P3",
+      "pu": 0.9722170746227117,
+      "volts_LL": 583.330244773627
+    },
+    {
+      "case": "Growth",
+      "bus": "COMP",
+      "pu": 0.9673758243367172,
+      "volts_LL": 580.4254946020303
+    },
+    {
+      "case": "Growth",
+      "bus": "FAN",
+      "pu": 0.9637694163728079,
+      "volts_LL": 578.2616498236847
+    },
+    {
+      "case": "Growth",
+      "bus": "AUX",
+      "pu": 0.9706629383314013,
+      "volts_LL": 582.3977629988408
+    },
+    {
+      "case": "Growth",
+      "bus": "LV",
+      "pu": 0.9497925908575487,
+      "volts_LL": 197.5568588983701
+    },
+    {
+      "case": "Growth",
+      "bus": "PANEL",
+      "pu": 0.944553671690076,
+      "volts_LL": 196.4671637115358
+    },
+    {
+      "case": "Overlap",
+      "bus": "GRID",
+      "pu": 1.0,
+      "volts_LL": 25000.0
+    },
+    {
+      "case": "Overlap",
+      "bus": "MAIN",
+      "pu": 0.9722761826118081,
+      "volts_LL": 583.3657095670849
+    },
+    {
+      "case": "Overlap",
+      "bus": "MCC",
+      "pu": 0.9697284925565324,
+      "volts_LL": 581.8370955339194
+    },
+    {
+      "case": "Overlap",
+      "bus": "P1",
+      "pu": 0.9633396387346213,
+      "volts_LL": 578.0037832407728
+    },
+    {
+      "case": "Overlap",
+      "bus": "P2",
+      "pu": 0.961853063226795,
+      "volts_LL": 577.111837936077
+    },
+    {
+      "case": "Overlap",
+      "bus": "P3",
+      "pu": 0.960361812678896,
+      "volts_LL": 576.2170876073376
+    },
+    {
+      "case": "Overlap",
+      "bus": "COMP",
+      "pu": 0.9659996943149877,
+      "volts_LL": 579.5998165889926
+    },
+    {
+      "case": "Overlap",
+      "bus": "FAN",
+      "pu": 0.9632289546035645,
+      "volts_LL": 577.9373727621387
+    },
+    {
+      "case": "Overlap",
+      "bus": "AUX",
+      "pu": 0.9693200454170111,
+      "volts_LL": 581.5920272502067
+    },
+    {
+      "case": "Overlap",
+      "bus": "LV",
+      "pu": 0.953384713534816,
+      "volts_LL": 198.30402041524172
+    },
+    {
+      "case": "Overlap",
+      "bus": "PANEL",
+      "pu": 0.949375276055099,
+      "volts_LL": 197.47005741946057
+    },
+    {
+      "case": "Combined",
+      "bus": "GRID",
+      "pu": 1.0,
+      "volts_LL": 25000.0
+    },
+    {
+      "case": "Combined",
+      "bus": "MAIN",
+      "pu": 0.9632295131087023,
+      "volts_LL": 577.9377078652213
+    },
+    {
+      "case": "Combined",
+      "bus": "MCC",
+      "pu": 0.9598749126709959,
+      "volts_LL": 575.9249476025975
+    },
+    {
+      "case": "Combined",
+      "bus": "P1",
+      "pu": 0.9514656438987943,
+      "volts_LL": 570.8793863392765
+    },
+    {
+      "case": "Combined",
+      "bus": "P2",
+      "pu": 0.9495035297369386,
+      "volts_LL": 569.7021178421631
+    },
+    {
+      "case": "Combined",
+      "bus": "P3",
+      "pu": 0.9475331336398821,
+      "volts_LL": 568.5198801839292
+    },
+    {
+      "case": "Combined",
+      "bus": "COMP",
+      "pu": 0.9549706922549073,
+      "volts_LL": 572.9824153529444
+    },
+    {
+      "case": "Combined",
+      "bus": "FAN",
+      "pu": 0.951316324103534,
+      "volts_LL": 570.7897944621203
+    },
+    {
+      "case": "Combined",
+      "bus": "AUX",
+      "pu": 0.9593250607307048,
+      "volts_LL": 575.5950364384229
+    },
+    {
+      "case": "Combined",
+      "bus": "LV",
+      "pu": 0.9381884783526113,
+      "volts_LL": 195.14320349734317
+    },
+    {
+      "case": "Combined",
+      "bus": "PANEL",
+      "pu": 0.9328840197273189,
+      "volts_LL": 194.03987610328232
+    },
+    {
+      "case": "Start P3",
+      "bus": "GRID",
+      "pu": 1.0,
+      "volts_LL": 25000.0
+    },
+    {
+      "case": "Start P3",
+      "bus": "MAIN",
+      "pu": 0.9081800446273509,
+      "volts_LL": 544.9080267764105
+    },
+    {
+      "case": "Start P3",
+      "bus": "MCC",
+      "pu": 0.9025042325859177,
+      "volts_LL": 541.5025395515506
+    },
+    {
+      "case": "Start P3",
+      "bus": "P1",
+      "pu": 0.8956323575068894,
+      "volts_LL": 537.3794145041336
+    },
+    {
+      "case": "Start P3",
+      "bus": "P2",
+      "pu": 0.8940313045683334,
+      "volts_LL": 536.418782741
+    },
+    {
+      "case": "Start P3",
+      "bus": "P3",
+      "pu": 0.8682239965857584,
+      "volts_LL": 520.934397951455
+    },
+    {
+      "case": "Start P3",
+      "bus": "COMP",
+      "pu": 0.8984949776571488,
+      "volts_LL": 539.0969865942892
+    },
+    {
+      "case": "Start P3",
+      "bus": "FAN",
+      "pu": 0.8955119051875092,
+      "volts_LL": 537.3071431125055
+    },
+    {
+      "case": "Start P3",
+      "bus": "AUX",
+      "pu": 0.905006033604034,
+      "volts_LL": 543.0036201624204
+    },
+    {
+      "case": "Start P3",
+      "bus": "LV",
+      "pu": 0.8878638096553244,
+      "volts_LL": 184.67567240830746
+    },
+    {
+      "case": "Start P3",
+      "bus": "PANEL",
+      "pu": 0.8835556753837884,
+      "volts_LL": 183.77958047982798
+    },
+    {
+      "case": "500 duty",
+      "bus": "GRID",
+      "pu": 1.0,
+      "volts_LL": 25000.0
+    },
+    {
+      "case": "500 duty",
+      "bus": "MAIN",
+      "pu": 0.9704726023378595,
+      "volts_LL": 582.2835614027157
+    },
+    {
+      "case": "500 duty",
+      "bus": "MCC",
+      "pu": 0.9686984995715237,
+      "volts_LL": 581.2190997429142
+    },
+    {
+      "case": "500 duty",
+      "bus": "P1",
+      "pu": 0.9623027612477641,
+      "volts_LL": 577.3816567486584
+    },
+    {
+      "case": "500 duty",
+      "bus": "P2",
+      "pu": 0.960814557188357,
+      "volts_LL": 576.4887343130141
+    },
+    {
+      "case": "500 duty",
+      "bus": "P3",
+      "pu": 0.9686984995715238,
+      "volts_LL": 581.2190997429142
+    },
+    {
+      "case": "500 duty",
+      "bus": "COMP",
+      "pu": 0.9649657018432893,
+      "volts_LL": 578.9794211059736
+    },
+    {
+      "case": "500 duty",
+      "bus": "FAN",
+      "pu": 0.9621919399428827,
+      "volts_LL": 577.3151639657295
+    },
+    {
+      "case": "500 duty",
+      "bus": "AUX",
+      "pu": 0.967510752715924,
+      "volts_LL": 580.5064516295544
+    },
+    {
+      "case": "500 duty",
+      "bus": "LV",
+      "pu": 0.9515438619207067,
+      "volts_LL": 197.921123279507
+    },
+    {
+      "case": "500 duty",
+      "bus": "PANEL",
+      "pu": 0.9475266013974966,
+      "volts_LL": 197.08553309067926
+    },
+    {
+      "case": "500 growth",
+      "bus": "GRID",
+      "pu": 1.0,
+      "volts_LL": 25000.0
+    },
+    {
+      "case": "500 growth",
+      "bus": "MAIN",
+      "pu": 0.9608074279614319,
+      "volts_LL": 576.4844567768591
+    },
+    {
+      "case": "500 growth",
+      "bus": "MCC",
+      "pu": 0.9584711019202585,
+      "volts_LL": 575.0826611521551
+    },
+    {
+      "case": "500 growth",
+      "bus": "P1",
+      "pu": 0.9500492951777882,
+      "volts_LL": 570.029577106673
+    },
+    {
+      "case": "500 growth",
+      "bus": "P2",
+      "pu": 0.9480841904214653,
+      "volts_LL": 568.8505142528792
+    },
+    {
+      "case": "500 growth",
+      "bus": "P3",
+      "pu": 0.9584711019202585,
+      "volts_LL": 575.0826611521551
+    },
+    {
+      "case": "500 growth",
+      "bus": "COMP",
+      "pu": 0.9535596146985948,
+      "volts_LL": 572.1357688191569
+    },
+    {
+      "case": "500 growth",
+      "bus": "FAN",
+      "pu": 0.9498997092442489,
+      "volts_LL": 569.9398255465493
+    },
+    {
+      "case": "500 growth",
+      "bus": "AUX",
+      "pu": 0.9568925997821034,
+      "volts_LL": 574.135559869262
+    },
+    {
+      "case": "500 growth",
+      "bus": "LV",
+      "pu": 0.9356979774119861,
+      "volts_LL": 194.6251793016931
+    },
+    {
+      "case": "500 growth",
+      "bus": "PANEL",
+      "pu": 0.9303792370071835,
+      "volts_LL": 193.51888129749418
+    },
+    {
+      "case": "Aux upgrade",
+      "bus": "GRID",
+      "pu": 1.0,
+      "volts_LL": 25000.0
+    },
+    {
+      "case": "Aux upgrade",
+      "bus": "MAIN",
+      "pu": 0.9745509917274688,
+      "volts_LL": 584.7305950364813
+    },
+    {
+      "case": "Aux upgrade",
+      "bus": "MCC",
+      "pu": 0.9722483800243449,
+      "volts_LL": 583.3490280146069
+    },
+    {
+      "case": "Aux upgrade",
+      "bus": "P1",
+      "pu": 0.9639480157272392,
+      "volts_LL": 578.3688094363434
+    },
+    {
+      "case": "Aux upgrade",
+      "bus": "P2",
+      "pu": 0.962011865398023,
+      "volts_LL": 577.2071192388138
+    },
+    {
+      "case": "Aux upgrade",
+      "bus": "P3",
+      "pu": 0.9722483800243449,
+      "volts_LL": 583.3490280146069
+    },
+    {
+      "case": "Aux upgrade",
+      "bus": "COMP",
+      "pu": 0.9674072873919797,
+      "volts_LL": 580.4443724351878
+    },
+    {
+      "case": "Aux upgrade",
+      "bus": "FAN",
+      "pu": 0.963800999450878,
+      "volts_LL": 578.2805996705268
+    },
+    {
+      "case": "Aux upgrade",
+      "bus": "AUX",
+      "pu": 0.9707185781330969,
+      "volts_LL": 582.4311468798581
+    },
+    {
+      "case": "Aux upgrade",
+      "bus": "LV",
+      "pu": 0.9583627765839715,
+      "volts_LL": 199.33945752946605
+    },
+    {
+      "case": "Aux upgrade",
+      "bus": "PANEL",
+      "pu": 0.9531712253779339,
+      "volts_LL": 198.25961487861022
+    },
+    {
+      "case": "Both upgrades",
+      "bus": "GRID",
+      "pu": 1.0,
+      "volts_LL": 25000.0
+    },
+    {
+      "case": "Both upgrades",
+      "bus": "MAIN",
+      "pu": 0.972931036533311,
+      "volts_LL": 583.7586219199866
+    },
+    {
+      "case": "Both upgrades",
+      "bus": "MCC",
+      "pu": 0.9696108142160085,
+      "volts_LL": 581.7664885296051
+    },
+    {
+      "case": "Both upgrades",
+      "bus": "P1",
+      "pu": 0.9612874748031829,
+      "volts_LL": 576.7724848819097
+    },
+    {
+      "case": "Both upgrades",
+      "bus": "P2",
+      "pu": 0.9593458488359825,
+      "volts_LL": 575.6075093015894
+    },
+    {
+      "case": "Both upgrades",
+      "bus": "P3",
+      "pu": 0.9573961986981061,
+      "volts_LL": 574.4377192188637
+    },
+    {
+      "case": "Both upgrades",
+      "bus": "COMP",
+      "pu": 0.9647564025181711,
+      "volts_LL": 578.8538415109026
+    },
+    {
+      "case": "Both upgrades",
+      "bus": "FAN",
+      "pu": 0.9611399737751263,
+      "volts_LL": 576.6839842650758
+    },
+    {
+      "case": "Both upgrades",
+      "bus": "AUX",
+      "pu": 0.9690919944164184,
+      "volts_LL": 581.455196649851
+    },
+    {
+      "case": "Both upgrades",
+      "bus": "LV",
+      "pu": 0.9567144286491859,
+      "volts_LL": 198.99660115903063
+    },
+    {
+      "case": "Both upgrades",
+      "bus": "PANEL",
+      "pu": 0.9515138339337458,
+      "volts_LL": 197.9148774582191
+    }
+  ],
+  "faults": [
+    {
+      "bus": "GRID",
+      "max_kA": 5.7735026918962555,
+      "min_kA": 2.309401076758504
+    },
+    {
+      "bus": "MAIN",
+      "max_kA": 12.928548144068687,
+      "min_kA": 9.9927497342436
+    },
+    {
+      "bus": "MCC",
+      "max_kA": 12.410435019854894,
+      "min_kA": 9.59695280968821
+    },
+    {
+      "bus": "P1",
+      "max_kA": 9.838426475004661,
+      "min_kA": 7.467985497476227
+    },
+    {
+      "bus": "P2",
+      "max_kA": 9.338670294718435,
+      "min_kA": 7.0494199804696995
+    },
+    {
+      "bus": "P3",
+      "max_kA": 8.875182427574666,
+      "min_kA": 6.662873845490513
+    },
+    {
+      "bus": "COMP",
+      "max_kA": 6.9576438429822085,
+      "min_kA": 4.822749107056992
+    },
+    {
+      "bus": "FAN",
+      "max_kA": 2.7216733798911092,
+      "min_kA": 1.768569188418351
+    },
+    {
+      "bus": "AUX",
+      "max_kA": 7.546810161809541,
+      "min_kA": 5.230403910238997
+    },
+    {
+      "bus": "LV",
+      "max_kA": 2.9450176306815954,
+      "min_kA": 2.4152935619926774
+    },
+    {
+      "bus": "PANEL",
+      "max_kA": 2.6989668151732635,
+      "min_kA": 2.171705397176597
+    }
+  ],
+  "materials": [
+    {
+      "item": "T1",
+      "qty": 1,
+      "unit": "unit",
+      "CAD_each": 46000,
+      "CAD_total": 46000
+    },
+    {
+      "item": "T2",
+      "qty": 1,
+      "unit": "unit",
+      "CAD_each": 5200,
+      "CAD_total": 5200
+    },
+    {
+      "item": "MV incoming assembly",
+      "qty": 1,
+      "unit": "assembly",
+      "CAD_each": 32000,
+      "CAD_total": 32000
+    },
+    {
+      "item": "600 V switchboard",
+      "qty": 1,
+      "unit": "assembly",
+      "CAD_each": 25500,
+      "CAD_total": 25500
+    },
+    {
+      "item": "MCC with motor starters",
+      "qty": 1,
+      "unit": "assembly",
+      "CAD_each": 49000,
+      "CAD_total": 49000
+    },
+    {
+      "item": "208 V panel",
+      "qty": 1,
+      "unit": "unit",
+      "CAD_each": 4500,
+      "CAD_total": 4500
+    },
+    {
+      "item": "F1",
+      "qty": 120,
+      "unit": "set-m",
+      "CAD_each": 155,
+      "CAD_total": 18600
+    },
+    {
+      "item": "F2",
+      "qty": 65,
+      "unit": "set-m",
+      "CAD_each": 94,
+      "CAD_total": 6110
+    },
+    {
+      "item": "F3",
+      "qty": 80,
+      "unit": "set-m",
+      "CAD_each": 94,
+      "CAD_total": 7520
+    },
+    {
+      "item": "F4",
+      "qty": 95,
+      "unit": "set-m",
+      "CAD_each": 94,
+      "CAD_total": 8930
+    },
+    {
+      "item": "F5",
+      "qty": 50,
+      "unit": "set-m",
+      "CAD_each": 28,
+      "CAD_total": 1400
+    },
+    {
+      "item": "F6",
+      "qty": 70,
+      "unit": "set-m",
+      "CAD_each": 15,
+      "CAD_total": 1050
+    },
+    {
+      "item": "F7",
+      "qty": 30,
+      "unit": "set-m",
+      "CAD_each": 22,
+      "CAD_total": 660
+    },
+    {
+      "item": "F8",
+      "qty": 20,
+      "unit": "set-m",
+      "CAD_each": 74,
+      "CAD_total": 1480
+    }
+  ],
+  "costs": 207950,
+  "timing": [
+    {
+      "A": 260,
+      "branch_s": 17.84071309886947,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 266,
+      "branch_s": 11.276882948439033,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 273,
+      "branch_s": 7.946564400583266,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 279,
+      "branch_s": 6.3710844706298415,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 286,
+      "branch_s": 5.196268980904801,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 294,
+      "branch_s": 4.3108237171024735,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 301,
+      "branch_s": 3.763553551295127,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 309,
+      "branch_s": 3.2967561890879367,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 316,
+      "branch_s": 2.9808666948119305,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 324,
+      "branch_s": 2.692763016216411,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 332,
+      "branch_s": 2.460627458533528,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 341,
+      "branch_s": 2.2480052571723474,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 349,
+      "branch_s": 2.091259912907445,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 358,
+      "branch_s": 1.9424777504625053,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 367,
+      "branch_s": 1.8163960478054755,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 376,
+      "branch_s": 1.7081567640108117,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 385,
+      "branch_s": 1.6141969814892254,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 395,
+      "branch_s": 1.5233166995250933,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 405,
+      "branch_s": 1.444010546528639,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 415,
+      "branch_s": 1.3741793241073805,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 426,
+      "branch_s": 1.3063864165690484,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 436,
+      "branch_s": 1.251595328153712,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 447,
+      "branch_s": 1.1976303178626049,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 458,
+      "branch_s": 1.1492586623185173,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 470,
+      "branch_s": 1.1018873668727969,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 482,
+      "branch_s": 1.0593030828610697,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 494,
+      "branch_s": 1.0208034507827688,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 506,
+      "branch_s": 0.9858175778119256,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 519,
+      "branch_s": 0.9513396413339203,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 532,
+      "branch_s": 0.9199457921874398,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 545,
+      "branch_s": 0.8912315234850663,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 559,
+      "branch_s": 0.8629205477896628,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 572,
+      "branch_s": 0.8387587640024988,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 587,
+      "branch_s": 0.813110829784414,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 601,
+      "branch_s": 0.7910741123138229,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 617,
+      "branch_s": 0.7678646914116064,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 632,
+      "branch_s": 0.7477968251303297,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 648,
+      "branch_s": 0.7279845436091593,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 664,
+      "branch_s": 0.7096329328192713,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 681,
+      "branch_s": 0.6915554950090731,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 698,
+      "branch_s": 0.6747813667105212,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 715,
+      "branch_s": 0.6591699269823974,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 733,
+      "branch_s": 0.6437733577120625,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 751,
+      "branch_s": 0.6294212752630468,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 770,
+      "branch_s": 0.6152874117462539,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 789,
+      "branch_s": 0.6020903418527227,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 809,
+      "branch_s": 0.5891079165258508,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 829,
+      "branch_s": 0.5769650769444158,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 850,
+      "branch_s": 0.5650289247325762,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 871,
+      "branch_s": 0.5538451970056215,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 893,
+      "branch_s": 0.5428575983009002,
+      "main_s": null,
+      "gap_s": null
+    },
+    {
+      "A": 915,
+      "branch_s": 0.5325446341084474,
+      "main_s": 105.85509045198516,
+      "gap_s": 105.32254581787672
+    },
+    {
+      "A": 938,
+      "branch_s": 0.5224158691200822,
+      "main_s": 42.29884004076083,
+      "gap_s": 41.77642417164075
+    },
+    {
+      "A": 962,
+      "branch_s": 0.5124913251742325,
+      "main_s": 26.251015040095766,
+      "gap_s": 25.738523714921534
+    },
+    {
+      "A": 986,
+      "branch_s": 0.503163432636699,
+      "main_s": 19.15815167697369,
+      "gap_s": 18.65498824433699
+    },
+    {
+      "A": 1000,
+      "branch_s": 0.4979756107651397,
+      "main_s": 16.592143912832036,
+      "gap_s": 16.094168302066898
+    },
+    {
+      "A": 1011,
+      "branch_s": 0.4940223064566401,
+      "main_s": 15.029739312429674,
+      "gap_s": 14.535717005973034
+    },
+    {
+      "A": 1036,
+      "branch_s": 0.48541479524045084,
+      "main_s": 12.417874549165088,
+      "gap_s": 11.932459753924636
+    },
+    {
+      "A": 1062,
+      "branch_s": 0.47697777188914203,
+      "main_s": 10.555605368569704,
+      "gap_s": 10.078627596680562
+    },
+    {
+      "A": 1088,
+      "branch_s": 0.46901901309335664,
+      "main_s": 9.207522392951157,
+      "gap_s": 8.7385033798578
+    },
+    {
+      "A": 1116,
+      "branch_s": 0.46093520076541145,
+      "main_s": 8.117832972008522,
+      "gap_s": 7.65689777124311
+    },
+    {
+      "A": 1143,
+      "branch_s": 0.4535767041351704,
+      "main_s": 7.304171936517683,
+      "gap_s": 6.850595232382513
+    },
+    {
+      "A": 1172,
+      "branch_s": 0.4461087083894242,
+      "main_s": 6.609490734636456,
+      "gap_s": 6.163382026247032
+    },
+    {
+      "A": 1201,
+      "branch_s": 0.4390530515764916,
+      "main_s": 6.048058114249887,
+      "gap_s": 5.609005062673395
+    },
+    {
+      "A": 1231,
+      "branch_s": 0.4321506056946802,
+      "main_s": 5.570227760522698,
+      "gap_s": 5.138077154828018
+    },
+    {
+      "A": 1262,
+      "branch_s": 0.4254055366584128,
+      "main_s": 5.159141931923077,
+      "gap_s": 4.733736395264665
+    },
+    {
+      "A": 1294,
+      "branch_s": 0.41882068228280556,
+      "main_s": 4.802147203730776,
+      "gap_s": 4.38332652144797
+    },
+    {
+      "A": 1326,
+      "branch_s": 0.4125871807352819,
+      "main_s": 4.498332240070374,
+      "gap_s": 4.085745059335092
+    },
+    {
+      "A": 1359,
+      "branch_s": 0.40649609908803636,
+      "main_s": 4.228966695167789,
+      "gap_s": 3.8224705960797527
+    },
+    {
+      "A": 1393,
+      "branch_s": 0.4005489418351734,
+      "main_s": 3.9887503721038464,
+      "gap_s": 3.588201430268673
+    },
+    {
+      "A": 1428,
+      "branch_s": 0.39474636466785995,
+      "main_s": 3.773397553925288,
+      "gap_s": 3.378651189257428
+    },
+    {
+      "A": 1464,
+      "branch_s": 0.3890882884094677,
+      "main_s": 3.5794072103848826,
+      "gap_s": 3.190318921975415
+    },
+    {
+      "A": 1500,
+      "branch_s": 0.38371924541205077,
+      "main_s": 3.4083563788091653,
+      "gap_s": 3.0246371333971145
+    },
+    {
+      "A": 1538,
+      "branch_s": 0.37834004155896794,
+      "main_s": 3.2484108844318538,
+      "gap_s": 2.870070842872886
+    },
+    {
+      "A": 1576,
+      "branch_s": 0.3732330257169479,
+      "main_s": 3.106135387219841,
+      "gap_s": 2.732902361502893
+    },
+    {
+      "A": 1616,
+      "branch_s": 0.3681276062347086,
+      "main_s": 2.972379897102411,
+      "gap_s": 2.6042522908677026
+    },
+    {
+      "A": 1656,
+      "branch_s": 0.3632774763597119,
+      "main_s": 2.852490977757799,
+      "gap_s": 2.4892135013980874
+    },
+    {
+      "A": 1698,
+      "branch_s": 0.3584377117176723,
+      "main_s": 2.7392604272858945,
+      "gap_s": 2.3808227155682222
+    },
+    {
+      "A": 1740,
+      "branch_s": 0.35383663425737,
+      "main_s": 2.6370877214763997,
+      "gap_s": 2.2832510872190297
+    },
+    {
+      "A": 1784,
+      "branch_s": 0.3492523235285448,
+      "main_s": 2.5402022274964144,
+      "gap_s": 2.1909499039678697
+    },
+    {
+      "A": 1828,
+      "branch_s": 0.3448906414934716,
+      "main_s": 2.4522591057224923,
+      "gap_s": 2.1073684642290207
+    },
+    {
+      "A": 1874,
+      "branch_s": 0.34055026877152605,
+      "main_s": 2.368573353494208,
+      "gap_s": 2.0280230847226823
+    },
+    {
+      "A": 1921,
+      "branch_s": 0.3363295092026982,
+      "main_s": 2.2906228747774056,
+      "gap_s": 1.9542933655747072
+    },
+    {
+      "A": 1969,
+      "branch_s": 0.33222499421321455,
+      "main_s": 2.2178638309424845,
+      "gap_s": 1.88563883672927
+    },
+    {
+      "A": 2000,
+      "branch_s": 0.3296773617780846,
+      "main_s": 2.174134723513253,
+      "gap_s": 1.8444573617351683
+    },
+    {
+      "A": 2018,
+      "branch_s": 0.32823335251117264,
+      "main_s": 2.1498171596944555,
+      "gap_s": 1.8215838071832828
+    },
+    {
+      "A": 2069,
+      "branch_s": 0.3242754522953952,
+      "main_s": 2.0848377463159014,
+      "gap_s": 1.7605622940205061
+    },
+    {
+      "A": 2120,
+      "branch_s": 0.32050301876561815,
+      "main_s": 2.0250894118110185,
+      "gap_s": 1.7045863930454004
+    },
+    {
+      "A": 2173,
+      "branch_s": 0.31676438747142494,
+      "main_s": 1.967873159320276,
+      "gap_s": 1.651108771848851
+    },
+    {
+      "A": 2228,
+      "branch_s": 0.31306585956378136,
+      "main_s": 1.9131296925754964,
+      "gap_s": 1.600063833011715
+    },
+    {
+      "A": 2283,
+      "branch_s": 0.30953810322306,
+      "main_s": 1.8625546641204176,
+      "gap_s": 1.5530165608973576
+    },
+    {
+      "A": 2340,
+      "branch_s": 0.306048883926855,
+      "main_s": 1.814035631771191,
+      "gap_s": 1.507986747844336
+    },
+    {
+      "A": 2399,
+      "branch_s": 0.3026028685997581,
+      "main_s": 1.767520153263504,
+      "gap_s": 1.464917284663746
+    },
+    {
+      "A": 2459,
+      "branch_s": 0.2992584827131789,
+      "main_s": 1.7236524508658675,
+      "gap_s": 1.4243939681526885
+    },
+    {
+      "A": 2520,
+      "branch_s": 0.2960116533278371,
+      "main_s": 1.68221720663797,
+      "gap_s": 1.3862055533101327
+    },
+    {
+      "A": 2584,
+      "branch_s": 0.2927591226057525,
+      "main_s": 1.6418025312415139,
+      "gap_s": 1.3490434086357614
+    },
+    {
+      "A": 2648,
+      "branch_s": 0.289652794501258,
+      "main_s": 1.6041868458636808,
+      "gap_s": 1.3145340513624229
+    },
+    {
+      "A": 2714,
+      "branch_s": 0.2865914064346056,
+      "main_s": 1.5680194014570086,
+      "gap_s": 1.281427995022403
+    },
+    {
+      "A": 2782,
+      "branch_s": 0.28357720919005924,
+      "main_s": 1.5332548288104257,
+      "gap_s": 1.2496776196203665
+    },
+    {
+      "A": 2852,
+      "branch_s": 0.2806120405483058,
+      "main_s": 1.4998455881458337,
+      "gap_s": 1.2192335475975278
+    },
+    {
+      "A": 2923,
+      "branch_s": 0.2777369524695075,
+      "main_s": 1.468174045324092,
+      "gap_s": 1.1904370928545844
+    },
+    {
+      "A": 2996,
+      "branch_s": 0.27491000576990604,
+      "main_s": 1.4377039126198765,
+      "gap_s": 1.1627939068499704
+    },
+    {
+      "A": 3071,
+      "branch_s": 0.2721322672862328,
+      "main_s": 1.4083917648290334,
+      "gap_s": 1.1362594975428006
+    },
+    {
+      "A": 3148,
+      "branch_s": 0.26940452340066645,
+      "main_s": 1.3801939022205647,
+      "gap_s": 1.1107893788198981
+    },
+    {
+      "A": 3227,
+      "branch_s": 0.2667273099411628,
+      "main_s": 1.3530667687049625,
+      "gap_s": 1.0863394587637996
+    },
+    {
+      "A": 3307,
+      "branch_s": 0.26413266669789115,
+      "main_s": 1.3272796012770214,
+      "gap_s": 1.0631469345791302
+    },
+    {
+      "A": 3390,
+      "branch_s": 0.2615558937257905,
+      "main_s": 1.3021465194338917,
+      "gap_s": 1.0405906257081012
+    },
+    {
+      "A": 3475,
+      "branch_s": 0.2590300876311484,
+      "main_s": 1.2779587447904572,
+      "gap_s": 1.0189286571593088
+    },
+    {
+      "A": 3562,
+      "branch_s": 0.25655503616466324,
+      "main_s": 1.2546759123241062,
+      "gap_s": 0.998120876159443
+    },
+    {
+      "A": 3651,
+      "branch_s": 0.2541303949180072,
+      "main_s": 1.2322588965593468,
+      "gap_s": 0.9781285016413397
+    },
+    {
+      "A": 3742,
+      "branch_s": 0.2517557052129898,
+      "main_s": 1.210669893727586,
+      "gap_s": 0.9589141885145962
+    },
+    {
+      "A": 3835,
+      "branch_s": 0.24943041027984098,
+      "main_s": 1.18987247549574,
+      "gap_s": 0.9404420652158989
+    },
+    {
+      "A": 3931,
+      "branch_s": 0.24713041254210188,
+      "main_s": 1.1696267444322603,
+      "gap_s": 0.9224963318901584
+    },
+    {
+      "A": 4000,
+      "branch_s": 0.24553632257721864,
+      "main_s": 1.1557806421826002,
+      "gap_s": 0.9102443196053815
+    },
+    {
+      "A": 4030,
+      "branch_s": 0.2448579247508363,
+      "main_s": 1.1499335942298472,
+      "gap_s": 0.905075669479011
+    },
+    {
+      "A": 4130,
+      "branch_s": 0.24265790839849607,
+      "main_s": 1.1311557213755077,
+      "gap_s": 0.8884978129770116
+    },
+    {
+      "A": 4234,
+      "branch_s": 0.24046466122179835,
+      "main_s": 1.1127106453919196,
+      "gap_s": 0.8722459841701212
+    },
+    {
+      "A": 4340,
+      "branch_s": 0.23832189259058173,
+      "main_s": 1.0949495247878127,
+      "gap_s": 0.856627632197231
+    },
+    {
+      "A": 4448,
+      "branch_s": 0.23622835271047035,
+      "main_s": 1.077838849426082,
+      "gap_s": 0.8416104967156116
+    },
+    {
+      "A": 4559,
+      "branch_s": 0.23416458156810982,
+      "main_s": 1.0612011304057742,
+      "gap_s": 0.8270365488376644
+    },
+    {
+      "A": 4673,
+      "branch_s": 0.23213154906997785,
+      "main_s": 1.0450296711369385,
+      "gap_s": 0.8128981220669607
+    },
+    {
+      "A": 4790,
+      "branch_s": 0.23013003293744722,
+      "main_s": 1.029316525570333,
+      "gap_s": 0.7991864926328858
+    },
+    {
+      "A": 4910,
+      "branch_s": 0.2281606370838998,
+      "main_s": 1.0140527340451653,
+      "gap_s": 0.7858920969612655
+    },
+    {
+      "A": 5033,
+      "branch_s": 0.22622380887398333,
+      "main_s": 0.9992285302032128,
+      "gap_s": 0.7730047213292295
+    },
+    {
+      "A": 5158,
+      "branch_s": 0.2243346611248531,
+      "main_s": 0.9849447917304359,
+      "gap_s": 0.7606101306055828
+    },
+    {
+      "A": 5287,
+      "branch_s": 0.22246316938163763,
+      "main_s": 0.970962393913085,
+      "gap_s": 0.7484992245314475
+    },
+    {
+      "A": 5420,
+      "branch_s": 0.2206111860537322,
+      "main_s": 0.9572873076429521,
+      "gap_s": 0.7366761215892199
+    },
+    {
+      "A": 5555,
+      "branch_s": 0.21880651143765548,
+      "main_s": 0.9441134919144231,
+      "gap_s": 0.7253069804767676
+    },
+    {
+      "A": 5694,
+      "branch_s": 0.2170222370493705,
+      "main_s": 0.9312335494513121,
+      "gap_s": 0.7142113124019416
+    },
+    {
+      "A": 5836,
+      "branch_s": 0.21527174256998421,
+      "main_s": 0.9187352076312837,
+      "gap_s": 0.7034634650612994
+    },
+    {
+      "A": 5982,
+      "branch_s": 0.21354309562394422,
+      "main_s": 0.9065245899713361,
+      "gap_s": 0.6929814943473919
+    },
+    {
+      "A": 6000,
+      "branch_s": 0.21333473590765406,
+      "main_s": 0.9050615429283985,
+      "gap_s": 0.6917268070207444
+    },
+    {
+      "A": 6132,
+      "branch_s": 0.2118372824540808,
+      "main_s": 0.8946015578779246,
+      "gap_s": 0.6827642754238439
+    },
+    {
+      "A": 6285,
+      "branch_s": 0.21016583213422574,
+      "main_s": 0.8830385132588411,
+      "gap_s": 0.6728726811246153
+    },
+    {
+      "A": 6442,
+      "branch_s": 0.20851786916208995,
+      "main_s": 0.8717522872770225,
+      "gap_s": 0.6632344181149326
+    },
+    {
+      "A": 6603,
+      "branch_s": 0.20689398232203193,
+      "main_s": 0.8607403476150243,
+      "gap_s": 0.6538463652929923
+    },
+    {
+      "A": 6663,
+      "branch_s": 0.2063050313206166,
+      "main_s": 0.8567730626894565,
+      "gap_s": 0.6504680313688399
+    },
+    {
+      "A": 6768,
+      "branch_s": 0.2052946351847054,
+      "main_s": 0.849999414628081,
+      "gap_s": 0.6447047794433757
+    },
+    {
+      "A": 6938,
+      "branch_s": 0.2037110451862404,
+      "main_s": 0.839465111956972,
+      "gap_s": 0.6357540667707317
+    },
+    {
+      "A": 7111,
+      "branch_s": 0.20216207975001899,
+      "main_s": 0.8292568196351299,
+      "gap_s": 0.6270947398851109
+    },
+    {
+      "A": 7289,
+      "branch_s": 0.2006299545737005,
+      "main_s": 0.8192513168155194,
+      "gap_s": 0.618621362241819
+    },
+    {
+      "A": 7471,
+      "branch_s": 0.19912383417600962,
+      "main_s": 0.8095034305725621,
+      "gap_s": 0.6103795963965525
+    },
+    {
+      "A": 7658,
+      "branch_s": 0.19763587631268006,
+      "main_s": 0.7999574374225868,
+      "gap_s": 0.6023215611099068
+    },
+    {
+      "A": 7849,
+      "branch_s": 0.1961743788336785,
+      "main_s": 0.7906617491494308,
+      "gap_s": 0.5944873703157523
+    },
+    {
+      "A": 8046,
+      "branch_s": 0.19472471137332362,
+      "main_s": 0.7815191572540696,
+      "gap_s": 0.586794445880746
+    },
+    {
+      "A": 8247,
+      "branch_s": 0.19330216399973016,
+      "main_s": 0.7726220338902522,
+      "gap_s": 0.579319869890522
+    },
+    {
+      "A": 8453,
+      "branch_s": 0.191899705461623,
+      "main_s": 0.7639218393583285,
+      "gap_s": 0.5720221338967055
+    },
+    {
+      "A": 8664,
+      "branch_s": 0.19051770905045745,
+      "main_s": 0.7554169852254966,
+      "gap_s": 0.5648992761750391
+    },
+    {
+      "A": 8875,
+      "branch_s": 0.18918738290075254,
+      "main_s": 0.7472934980654222,
+      "gap_s": 0.5581061151646697
+    },
+    {
+      "A": 8881,
+      "branch_s": 0.18915027684958372,
+      "main_s": 0.7470677984857174,
+      "gap_s": 0.5579175216361336
+    },
+    {
+      "A": 9103,
+      "branch_s": 0.18780425910877244,
+      "main_s": 0.7389127697453711,
+      "gap_s": 0.5511085106365987
+    },
+    {
+      "A": 9331,
+      "branch_s": 0.18647403290356787,
+      "main_s": 0.7309145119773761,
+      "gap_s": 0.5444404790738082
+    },
+    {
+      "A": 9564,
+      "branch_s": 0.1851657881902812,
+      "main_s": 0.723106994498213,
+      "gap_s": 0.5379412063079319
+    },
+    {
+      "A": 9803,
+      "branch_s": 0.1838741757221458,
+      "main_s": 0.7154550885690895,
+      "gap_s": 0.5315809128469436
+    },
+    {
+      "A": 10048,
+      "branch_s": 0.1825996926403107,
+      "main_s": 0.707958948593557,
+      "gap_s": 0.5253592559532463
+    },
+    {
+      "A": 10299,
+      "branch_s": 0.18134274409485168,
+      "main_s": 0.7006181940534972,
+      "gap_s": 0.5192754499586456
+    },
+    {
+      "A": 10557,
+      "branch_s": 0.18009892089721685,
+      "main_s": 0.6934046373066775,
+      "gap_s": 0.5133057164094605
+    },
+    {
+      "A": 10821,
+      "branch_s": 0.17887355042908498,
+      "main_s": 0.6863467545613056,
+      "gap_s": 0.5074732041322205
+    },
+    {
+      "A": 11091,
+      "branch_s": 0.17766678837297029,
+      "main_s": 0.6794427721552728,
+      "gap_s": 0.5017759837823026
+    },
+    {
+      "A": 11369,
+      "branch_s": 0.17647028164697726,
+      "main_s": 0.6726427767258478,
+      "gap_s": 0.49617249507887057
+    },
+    {
+      "A": 11653,
+      "branch_s": 0.17529314038754212,
+      "main_s": 0.6659964388877289,
+      "gap_s": 0.49070329850018674
+    },
+    {
+      "A": 11944,
+      "branch_s": 0.17413139953618603,
+      "main_s": 0.6594790430871892,
+      "gap_s": 0.4853476435510031
+    },
+    {
+      "A": 12243,
+      "branch_s": 0.17298162704782521,
+      "main_s": 0.6530694690886475,
+      "gap_s": 0.4800878420408223
+    },
+    {
+      "A": 12549,
+      "branch_s": 0.17184814440834967,
+      "main_s": 0.6467899464410166,
+      "gap_s": 0.47494180203266695
+    },
+    {
+      "A": 12863,
+      "branch_s": 0.17072763822134432,
+      "main_s": 0.6406202549618374,
+      "gap_s": 0.4698926167404931
+    },
+    {
+      "A": 13184,
+      "branch_s": 0.1696239980681512,
+      "main_s": 0.6345799713192953,
+      "gap_s": 0.46495597325114413
+    },
+    {
+      "A": 13514,
+      "branch_s": 0.16853078368572783,
+      "main_s": 0.628632180145021,
+      "gap_s": 0.46010139645929315
+    },
+    {
+      "A": 13852,
+      "branch_s": 0.16745185487637887,
+      "main_s": 0.6227963825786241,
+      "gap_s": 0.45534452770224526
+    },
+    {
+      "A": 14198,
+      "branch_s": 0.16638749994493862,
+      "main_s": 0.6170724828027622,
+      "gap_s": 0.45068498285782355
+    },
+    {
+      "A": 14553,
+      "branch_s": 0.16533503409493594,
+      "main_s": 0.6114445407039646,
+      "gap_s": 0.44610950660902865
+    },
+    {
+      "A": 14917,
+      "branch_s": 0.1642949417100296,
+      "main_s": 0.6059137824123286,
+      "gap_s": 0.44161884070229906
+    }
+  ],
+  "window": [
+    {
+      "A": 6663,
+      "branch_s": 0.2063050313206166,
+      "main_s": 0.8567730626894565,
+      "gap_s": 0.6504680313688399
+    },
+    {
+      "A": 6768,
+      "branch_s": 0.2052946351847054,
+      "main_s": 0.849999414628081,
+      "gap_s": 0.6447047794433757
+    },
+    {
+      "A": 6938,
+      "branch_s": 0.2037110451862404,
+      "main_s": 0.839465111956972,
+      "gap_s": 0.6357540667707317
+    },
+    {
+      "A": 7111,
+      "branch_s": 0.20216207975001899,
+      "main_s": 0.8292568196351299,
+      "gap_s": 0.6270947398851109
+    },
+    {
+      "A": 7289,
+      "branch_s": 0.2006299545737005,
+      "main_s": 0.8192513168155194,
+      "gap_s": 0.618621362241819
+    },
+    {
+      "A": 7471,
+      "branch_s": 0.19912383417600962,
+      "main_s": 0.8095034305725621,
+      "gap_s": 0.6103795963965525
+    },
+    {
+      "A": 7658,
+      "branch_s": 0.19763587631268006,
+      "main_s": 0.7999574374225868,
+      "gap_s": 0.6023215611099068
+    },
+    {
+      "A": 7849,
+      "branch_s": 0.1961743788336785,
+      "main_s": 0.7906617491494308,
+      "gap_s": 0.5944873703157523
+    },
+    {
+      "A": 8046,
+      "branch_s": 0.19472471137332362,
+      "main_s": 0.7815191572540696,
+      "gap_s": 0.586794445880746
+    },
+    {
+      "A": 8247,
+      "branch_s": 0.19330216399973016,
+      "main_s": 0.7726220338902522,
+      "gap_s": 0.579319869890522
+    },
+    {
+      "A": 8453,
+      "branch_s": 0.191899705461623,
+      "main_s": 0.7639218393583285,
+      "gap_s": 0.5720221338967055
+    },
+    {
+      "A": 8664,
+      "branch_s": 0.19051770905045745,
+      "main_s": 0.7554169852254966,
+      "gap_s": 0.5648992761750391
+    },
+    {
+      "A": 8875,
+      "branch_s": 0.18918738290075254,
+      "main_s": 0.7472934980654222,
+      "gap_s": 0.5581061151646697
+    }
+  ],
+  "checks": [
+    "Duty converged",
+    "Duty real power balance within 0.01 W",
+    "Duty reactive power balance within 0.01 var",
+    "Duty matches scheduled kW",
+    "Growth converged",
+    "Growth real power balance within 0.01 W",
+    "Growth reactive power balance within 0.01 var",
+    "Growth matches scheduled kW",
+    "Overlap converged",
+    "Overlap real power balance within 0.01 W",
+    "Overlap reactive power balance within 0.01 var",
+    "Overlap matches scheduled kW",
+    "Combined converged",
+    "Combined real power balance within 0.01 W",
+    "Combined reactive power balance within 0.01 var",
+    "Combined matches scheduled kW",
+    "Start P3 converged",
+    "Start P3 real power balance within 0.01 W",
+    "Start P3 reactive power balance within 0.01 var",
+    "500 duty converged",
+    "500 duty real power balance within 0.01 W",
+    "500 duty reactive power balance within 0.01 var",
+    "500 duty matches scheduled kW",
+    "500 growth converged",
+    "500 growth real power balance within 0.01 W",
+    "500 growth reactive power balance within 0.01 var",
+    "500 growth matches scheduled kW",
+    "Aux upgrade converged",
+    "Aux upgrade real power balance within 0.01 W",
+    "Aux upgrade reactive power balance within 0.01 var",
+    "Aux upgrade matches scheduled kW",
+    "Both upgrades converged",
+    "Both upgrades real power balance within 0.01 W",
+    "Both upgrades reactive power balance within 0.01 var",
+    "Both upgrades matches scheduled kW",
+    "2 pump Excel match",
+    "3 pump Excel match",
+    "Source maximum fault matches 250 MVA",
+    "Fault envelope ordered",
+    "P3 has less available current than MCC",
+    "Both elements pick up for the P3 fault range",
+    "One result for every branch in every case"
+  ],
+  "version": "3.5.6"
+}

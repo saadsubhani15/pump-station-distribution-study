@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pump station distribution study | PS-01</title>
+<style>
+*{box-sizing:border-box}body{background:#edf2f3;margin:0;color:#162e41;font:16px/1.52 Arial,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1030px;margin:auto}section{background:white;margin:24px 0;padding:4.8%;border-top:4px solid #007568}
+header,nav,.flex{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,small{font:bold 12px/1.5 monospace;color:#007568;letter-spacing:.06em;text-transform:uppercase}
+h1,h2,h3{line-height:1.1;letter-spacing:-.035em;margin:18px 0 12px}h1{font-size:clamp(31px,5vw,52px)}h2{font-size:32px}h3{font-size:21px}p{margin:10px 0}a{color:#15588a;text-underline-offset:3px}
+.intro{font-size:1.16em;color:#445b6a}.note{background:#e8f5f1;border-left:3px solid #007568;padding:12px 16px;margin:18px 0}
+.scroll{overflow:auto;margin:14px 0}table{width:100%;border-collapse:collapse;font-size:.9em;text-align:right;white-space:nowrap}
+th,td{padding:7px 8px;border-bottom:1px solid #d5e0e5}th{background:#193749;color:white}th:first-child,td:first-child{text-align:left}
+tbody tr:nth-child(even){background:#f2f6f7}.cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+button,select{color:#fff;border:0;background:#16415a;padding:10px 16px;font-size:1em;border-radius:5px;cursor:pointer}
+svg{display:block;width:100%;font-size:13px}.diagram svg{min-width:700px}
+#dash{background:#102d40;padding:22px;color:#fff;margin:22px 0;border-radius:8px}#dash select{background:white;color:#182b44}
+#dash p{font-size:.95em;color:#d5e6eb}#bars{margin:1.4em 0}
+.track{background:#2e4958;position:relative;height:10px}.track:after{content:"";background:white;width:1px;position:absolute;left:66.667%;height:18px;top:-4px}
+.track b{display:block;background:#54d3b9;height:100%}.bus{display:grid;grid-template-columns:70px 1fr 82px;align-items:center;gap:12px;font:14px monospace;margin:11px 0}.bus span:last-child{text-align:right}
+nav{margin:20px 0;font-size:14px}.refs{font-size:.89em;color:#49606c}.refs a{margin-right:14px}
+@media(max-width:650px){section{padding:18px;margin:10px 0}.cols{grid-template-columns:1fr;gap:0}#dash{padding:14px}.bus{grid-template-columns:50px 1fr 65px;gap:5px;font-size:12px}h2{font-size:26px}}
+@page{size:letter;margin:0.53in}
+@media print{body{font:10pt/1.30 Arial;background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}section{margin:0;padding:15px 0 0;break-before:page}section:first-child{break-before:auto}h1{font-size:29pt}h2{font-size:22pt}h3{font-size:14pt}th,td{padding:3px 6px}.scroll{overflow:visible}.diagram svg{min-width:0}.web,nav,#dash{display:none}svg{max-height:205px}.diagram svg{max-height:440px}p{margin:8px 0}.cols{gap:20px}.note{margin:12px 0}header{font-size:9pt}}
+</style><main>
+<section><header>PS-01 &nbsp; / &nbsp; Electrical engineering study <span>01 &nbsp; / &nbsp; Decision</span></header>
+<h1>How much capacity does a pump station need?</h1>
+<p class="intro">A third pump changes the answer. This fictional Alberta station normally runs two 150 kW pumps. The study compares a standby start, demand growth and sustained operation of all three pumps.</p>
+<nav><a href="#drawing">Single-line diagram</a><a href="#cables">Feeders</a><a href="#faults">Protection</a><a href="#cost">Materials and checks</a><button onclick="print()">Print report</button></nav>
+<div id="dash"><div class="flex"><label for="case">Explore the calculated bus voltages</label><select id="case"></select></div>
+<p id="summary" aria-live="polite"></p><div id="bars"></div>
+<p>Scale from 80% to 102.5% of nominal. The white marker is the study target of 95%. Amber marks a lower voltage. The starting case is a momentary estimate.</p></div>
+<div class="note"><b>For two pumps with 30% additional demand, investigate a 750 kVA main transformer and a 75 kVA auxiliary unit.</b> Increasing the auxiliary rating from 45 to 75 kVA lifts the 208 V panel from 196.5 to 198.3 V. The screening target is 197.6 V.</div>
+<h3>Operating cases and alternatives</h3>@@CASES@@
+<p><b>Duty</b> runs pumps 1 and 2. <b>Growth</b> adds 30% to all active load blocks at constant power factor. <b>Overlap</b> runs all three pumps at the original demand. <b>Combined</b> adds 30% to overlap. Growth represents added site demand at the same buses, not permission to overload an individual motor.</p>
+<p>The 500 kVA option reaches 107.8% in growth. The 750 kVA option reaches 101.3% in the combined stress test. For sustained combined duty, the 1,000 / 75 kVA alternative brings T1 to 75.2% and the lowest voltage to 95.15%. That leaves little voltage margin.</p>
+<p><b>Decision still open.</b> Confirm whether three pumps may run together, motor starting limits and the actual utility voltage range before selecting equipment. A larger transformer also raises fault current. The 0.95 per unit target is an assumed planning screen.</p>
+<p class="refs">Concept study, revision A. All loads, ratings, impedances and prices are illustrative. No field measurements or construction approval.</p>
+</section>
+<section id="drawing"><header>PS-01 &nbsp; / &nbsp; Distribution <span>02 &nbsp; / &nbsp; Design basis</span></header>
+<h2>From the utility to the pumps</h2>
+<p>The baseline arrangement uses two transformers, eight feeder routes and eleven modelled buses. LP and PP share the final panel bus. The drawing shows the baseline before upgrades.</p>
+<div class="scroll diagram">@@DRAWING@@</div>
+<div class="cols"><div><h3>One pump</h3><p>At 90% load, a 150 kW motor delivers 135 kW at the shaft. At 95% efficiency and 0.88 power factor, its input is 142.11 kW and 161.48 kVA. At nominal 600 V this gives 155.39 A from S / (√3 V).</p></div>
+<div><h3>Station demand</h3><p>Add real and reactive power separately. Two pumps and auxiliaries total 346.13 kW and 186.27 kvar, or 393.07 kVA. The source supplies 404.74 kVA once series resistance and reactance enter the model.</p></div></div>
+<p>The compressor and fan use 80% of rated shaft power with efficiencies of 92% and 90% and power factors of 0.85 and 0.84. The lighting and outlets draw 12 and 10.5 kW at 0.95 and 0.93 power factor respectively.</p>
+</section>
+<section id="cables"><header>PS-01 &nbsp; / &nbsp; Load flow <span>03 &nbsp; / &nbsp; Feeders</span></header>
+<h2>Where voltage is lost</h2>
+<p>Each cable passes the assumed current and 2% individual drop screens in the combined case. The panel still falls to 93.29% because drops accumulate through transformers and feeders.</p>
+<h3>Combined case with 750 / 45 kVA transformers</h3>
+@@FEEDS@@
+<p>Peak A is the largest steady RMS current across the four baseline operating cases. Trial A is the total assumed available current for the proposed sets. Margin equals trial current less operating current. Drop uses the difference in bus voltage magnitudes divided by nominal voltage.</p>
+<div class="cols"><div><h3>Current screen</h3><p>F1 carries 699.2 A. At an assumed 300 A per set, two sets fall short and three give 200.8 A of margin. F4 has the least fractional margin, with 213.2 A out of 225 A.</p></div>
+<div><h3>Voltage screen</h3><p>In growth, MAIN reaches 584.7 V. At the auxiliary primary the voltage is 582.4 V. The secondary falls to 197.6 V before the final cable and 196.5 V at PANEL.</p></div></div>
+<h3>Motor start sensitivity</h3>
+<p>The third pump starts while two run. At rated voltage, the model assumes six times estimated full-load current at 0.30 power factor. A constant impedance lets starting current fall with voltage. The solution gives 899 A at P3 and 86.82% terminal voltage.</p>
+<p>For this case T1 current reaches 172.8% of rated. The snapshot cannot predict acceleration, stall time or permissible overload duration. Check speed versus torque, starter method and upstream stiffness before specifying a starting scheme.</p>
+<h3>Model boundaries</h3>
+<p>Balanced 60 Hz AC, fixed 1.00 pu grid voltage and constant P and Q except for the starting motor. T1 uses 5.75% impedance and 0.95% resistance. T2 uses 4% and 1.7%. The comparison keeps those percentages fixed across ratings. Magnetizing current, core losses, shunt capacitance and phase shift are omitted.</p>
+<p>Copper resistance in Ω/km is 18.51 divided by area in mm² at 20 °C, corrected to 90 °C with 0.00393/°C. Reactance is 0.08 Ω/km. Parallel sets share current equally. All current limits are placeholders. Check installation method, terminal limits, ambient temperature, grouping, motor rules and fault withstand against actual data.</p>
+</section>
+<section id="faults"><header>PS-01 &nbsp; / &nbsp; Fault study <span>04 &nbsp; / &nbsp; Protection</span></header>
+<h2>More capacity increases fault duty</h2>
+<p>The larger T1 increases the main bus maximum from 12.93 to 16.94 kA. The larger T2 alone increases the panel maximum from 2.70 to 3.95 kA. These are initial symmetrical three-phase RMS fault estimates.</p>
+@@FAULTS@@
+<p>Baseline minimum and maximum use utility strengths of 100 and 250 MVA with R/X of 0.15 and 0.10. The calculation uses pandapower’s IEC 60909 method with the 10% LV tolerance option, bolted faults and a 90 °C conductor end temperature for minimum faults. Motor contributions, ground faults, arc flash and peak duty are excluded.</p>
+<h3>Illustrative main and branch timing</h3>
+@@CURVE@@
+<p>Using t = 0.14 × TMS / [(I / pickup)<sup>0.02</sup> − 1], the assumed branch uses 250 A and 0.10. The main uses 900 A and 0.25. At the upper P3 fault estimate of 8.875 kA the branch operates in 0.189 s and the main in 0.747 s. The smallest sampled gap is 0.558 s, above a 0.30 s study target.</p>
+<p>At the simulated 899 A start the branch characteristic also predicts operation if current persists. Actual device curves, tolerances, CT response, inrush, breaker clearing and motor thermal limits are needed. These ideal curves illustrate timing only. They are not field settings.</p>
+</section>
+<section id="cost"><header>PS-01 &nbsp; / &nbsp; Estimate <span>05 &nbsp; / &nbsp; Verification</span></header>
+<h2>Baseline materials allowance</h2>
+<p class="intro">CAD $@@TOTAL@@ for the 750 / 45 kVA reference arrangement. The allowances illustrate a quantity takeoff. They are invented for this exercise and do not price the proposed upgrades.</p>
+@@BOM@@
+<p>Each set-metre counts one metre of a three-phase set. F1 has three parallel 40 m routes. The estimate excludes motors, labour, civil works, grounding, neutrals, conduit, termination hardware, freight, taxes and contingency. Replace rates with quotations before budgeting.</p>
+<h3>How the results were checked</h3>
+<p>pandapower 3.5.6 solved nine Newton–Raphson cases. A separate Python implementation used a backward and forward sweep on a 1 MVA base. The largest mismatch across all buses and cases was below 0.000001 pu. Both calculations use the same assumed network. Agreement verifies the numerical implementation only.</p>
+<p>The study also checks real and reactive power balances, scheduled demand, source fault level and downstream fault trends. The workbook omits network losses. Its yellow cells support manual experiments and do not automatically rewrite the Python inputs.</p>
+<h3>Methods and scope</h3>
+<p class="refs"><a href="https://pandapower.readthedocs.io/en/stable/powerflow/ac.html">AC load flow</a> <a href="https://pandapower.readthedocs.io/en/v3.5.6/shortcircuit/run.html">Short circuits</a> <a href="https://www.electrical-installation.org/enwiki/Calculation_of_voltage_drop_in_steady_load_conditions">Cable impedance</a> <a href="https://library.e.abb.com/public/ed75f67ecb42641ec1257b130056a484/REF610_TRM_755310ENf_IEC.pdf#page=42">ABB inverse curves</a></p>
+<p class="refs">Educational model developed with AI assistance. The DXF was generated programmatically. A site design requires verified input data and engineering review.</p>
+</section>
+</main>
+<script>
+const model=@@DATA@@, choose=document.getElementById('case');
+model.cases.forEach((c,i)=>choose.add(new Option(c.case+'   ('+c.T1_kVA+' / '+c.T2_kVA+' kVA)',i)));
+function show(){
+ const c=model.cases[choose.selectedIndex];
+ document.getElementById('summary').textContent='Grid demand '+c.source_kVA.toFixed(1)+' kVA. Main transformer loading '+c.T1_pct.toFixed(1)+'%. Lowest voltage at '+c.worst_bus+'.';
+ document.getElementById('bars').innerHTML=model.buses.filter(b=>b.case===c.case).map(b=>'<div class="bus"><span>'+b.bus+'</span><div class="track"><b style="width:'+Math.max(0,Math.min(100,100*(b.pu-.80)/.225))+'%;background:'+(b.pu<.95?'#ffc280':'#54d3b9')+'"></b></div><span>'+(b.pu*100).toFixed(2)+'%</span></div>').join('');
+}
+choose.onchange=show;choose.selectedIndex=1;show();
+</script></html>
